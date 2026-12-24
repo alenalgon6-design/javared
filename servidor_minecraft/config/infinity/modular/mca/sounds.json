@@ -1,0 +1,140 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "mca:reaper.block"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:reaper.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:reaper.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:reaper.scythe_out"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:reaper.scythe_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:reaper.summon"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:silent"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.baby.laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.angry"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.celebrate"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.cough"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.cry"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.greet"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.no"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.sirben"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.snore"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.surprise"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.female.yes"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.angry"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.celebrate"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.cough"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.cry"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.greet"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.no"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.sirben"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.snore"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.surprise"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager.male.yes"
+		}
+	]
+}

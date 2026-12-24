@@ -1,0 +1,490 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -8382954,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:bad_feeling"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -9272941,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:barbedattack"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11123149,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:block_break"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6119795,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:bone_barrier"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -3611673,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:bone_chilling"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -9542813,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:bone_fracture"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11656923,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:cursed_mark"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -12350519,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:curseofthe_boat"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -15856369,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:dark_splash"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -15333873,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:dark_ward"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11448498,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:detonation"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -15395559,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:dogtruce"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -6695368,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:experience_container"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -11576741,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:fish_breath"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -3670016,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:furious_rampage"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16119285,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:gaze_of_terror"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -10769710,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:ice_barrier"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -9393633,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:infernal_flame"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -11119283,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:infestationof_flies"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -4839388,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:insect_protection"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -8375942,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:intoxication"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11446963,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:jawattack"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -7726815,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:lifesteal"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -8454144,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:light_rampage"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -8533996,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:living_bomb"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11706311,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:living_cocoon"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -11771077,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:living_cocoon_player_side"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1605,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:lost_items"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11918299,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:magic_depletion"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6553600,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:medium_rampage"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -8248798,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:minion_summon"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -10344912,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:myiasis"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -4974033,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:obsession"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6071958,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:overly_heavy_weapon"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6110003,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:predators_desire"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6110003,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:rabbit_agility"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -3470832,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:rampant_rampage"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11376835,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:rotten_smell"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -13882063,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:sacrifice"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -4198145,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:snow_storm"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -10251232,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:soul_stratification"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -4352983,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:stimulatingsurge"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -3169230,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:stimulation"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6110003,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:stone_persistence"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -13884120,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:stranglehold"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -4587520,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:strong_rampage"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1319354,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:stun"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -6316675,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:stunning_strike"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -3407668,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:sweet_madness"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:terrifying_presence"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -13283794,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:undead_summonun"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -16185079,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:unity_with_darkness"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -5430209,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:vampiric_touch"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -14803164,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "born_in_chaos_v1:wither_resistance"
+		}
+	]
+}

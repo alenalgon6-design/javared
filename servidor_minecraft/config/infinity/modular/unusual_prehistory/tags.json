@@ -1,0 +1,232 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ancient_plant_placeable"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_burrowing_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_grazing_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_mossy_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_muddy_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_rolling_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_snowy_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_burrowing_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_preferred_walking_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_sliding_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossil_replaceable"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_bone_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:guangdedendron_plantable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:guarded_by_kentrosaurus"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish_nibbling_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus_grazing_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lobe_finned_fish_nibbling_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_digging_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_grazing_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_grazing_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:petrified_tree_replaceable"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:petrified_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:prevents_egg_hatching"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_digging_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/barinasuchus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/brachiosaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/carnotaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/desmatosuchus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/dimorphodon_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/diplocaulus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/dromaeosaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/kaprosuchus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/kentrosaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/kimmeridgebrachypteraeschnidium_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/leptictidium_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/lystrosaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/majungasaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/manipulator_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/megalania_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/pachycephalosaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/praepusa_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/psilopterus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/pterodactylus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/talpanas_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/telecrex_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/therizinosaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/ulughbegsaurus_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:spawnable_blocks/unicorn_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:talpanas_pecking_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tar_pit_replaceable"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tartuosteus_nibbling_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:telecrex_pecking_blocks"
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:bloodshoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:elec_skill"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:electrichead_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:electroeffect"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:eye_of_flesh_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:garent_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:sand_wind"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:waterbomb"
+		}
+	]
+}

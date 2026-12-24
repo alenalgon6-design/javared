@@ -1,0 +1,64 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_boys"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_cartooncat"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_day"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_enigma"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_heaven_says"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_hunger"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_lavender"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_mx"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_neutral01"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_promise"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_smashing_windshields"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_sonic_cd_boss"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_tallyhall"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_touchtone"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_whitenoiz"
+		}
+	]
+}

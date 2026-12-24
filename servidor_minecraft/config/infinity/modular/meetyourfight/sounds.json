@@ -1,0 +1,156 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.bellringer.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.bellringer.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.bellringer.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.card.right"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.card.start"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.card.wrong"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.chips.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.chips.start"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.clap"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.snap"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.spin.loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.spin.start"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.dame_fortuna.spin.stop"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosalyne.crack"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosalyne.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosalyne.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosalyne.swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosalyne.swing.prepare"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosespirit.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosespirit.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosespirit.hurt.big"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosespirit.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosespirit.shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.rosespirit.warn"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.swampjaw.bomb"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.swampjaw.charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.swampjaw.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.swampjaw.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.swampjaw.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:entity.swampjaw.stun"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:item.proc.ace_of_iron"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:item.proc.caged_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:item.proc.slicers_dice"
+		}
+	]
+}

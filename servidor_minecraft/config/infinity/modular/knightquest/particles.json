@@ -1,0 +1,84 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "knightquest:blank_fireball"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blank_shockwave"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blastwave"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blue_blastwave"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blue_fireball"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bubble"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:fireball"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:ghosty"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:gremlin"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:poison"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:poison_cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:red_blastwave"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:red_fireball"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shockwave"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:snowflake"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:sparks"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:underwaterblastwave"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:underwatersparks"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:yellow"
+		}
+	]
+}

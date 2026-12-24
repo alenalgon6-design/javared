@@ -1,0 +1,3980 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cluttered:alabaster_french_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:alabaster_screen_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:alabaster_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:alabaster_window_divided"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:alabaster_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:analog_kitchen_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:ancient_codex"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:animated_flag_asexual"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:animated_flag_bisexual"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:animated_flag_lesbian"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:animated_flag_nonbinary"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:animated_flag_pansexual"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:animated_flag_rainbow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:animated_flag_transgender"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:antique_book_stand"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:antique_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:antique_bricks_border"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:antique_library_books"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:antique_map"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:antique_mini_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:antique_standing_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:apple_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:apple_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_black_cat"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_cyan"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_flower"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_fuchsia"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_gray"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_ivory"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_lemon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_light_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_light_gray"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_lime"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_magenta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_starry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_strawberry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_watermelon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:armchair_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:art_nouveau_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:art_nouveau_door_dark"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:assorted_glass_jars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:aura_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bamboo_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:basket_of_flowers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:basket_of_produce"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bee_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bee_lamp_angry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:berry_cake"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_with_flowers_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_with_flowers_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_with_flowers_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_with_flowers_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bicycle_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bifurcating_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:birdhouse_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:birdhouse_pastel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:birdhouse_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:birdhouse_unpainted"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_amaryllis_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_cat_counter_drawers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_cat_counter_left_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_cat_counter_right_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_cat_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_cat_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_cat_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:black_cat_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_bed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_cap"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_tv"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_wardrobe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_mushroom_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_rose_striped_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_rose_striped_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_rose_striped_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_roundhead"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blue_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:blueberry_muffin"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:book_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:box_of_paints"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:brass_key"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:briefcase_blank"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:briefcase_rover"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:brown_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bulletin_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bulletin_board_cluttered"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:bunny_book_ends"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:button_stool"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:caged_bulb"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:card_index"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cardboard_box_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cat_mugs_cluttered"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cat_plant_pot_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cat_plant_pot_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cauldron_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_acanthus"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_balustrade"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_border"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_chiseled_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_helix"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_meander"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_picket_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_picket_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar_doric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar_ionic"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar_starry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar_starry_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar_starry_doric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_pillar_starry_ionic"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_polished"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_subway_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_sun_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_victorian_bracket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_victorian_bracket_bow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_victorian_bracket_bow_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_victorian_bracket_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_victorian_bracket_scroll_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_victorian_bracket_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_victorian_bracket_star_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chalcedony_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:checkered_fruit_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:checkered_green_strawberry_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:checkered_green_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:checkered_pink_strawberry_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:checkered_pink_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chic_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chic_wallpaper_lower_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chic_wallpaper_upper_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:china_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chiseled_gold_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:chocolate_croissant"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cinnamon_bun"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:coffee_grinder"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:colosseo_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:colosseo_pillar_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:colosseo_pillar_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:colosseo_wall_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:confectionary_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:confectionary_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:confectionary_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:confectionery_table_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:confectionery_table_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cottage_armchair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cottage_bookcase"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cottage_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cottage_chair_cushioned"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cottage_ottoman"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cottage_side_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cottage_standing_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:crabapple_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:croissant"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cupid_bench"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:dark_starry_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:dark_starry_wallpaper_lower_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:dark_starry_wallpaper_upper_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_bed_geometric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_bed_quilted"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_bed_southern_flair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_chair_geometric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_chair_quilted"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_chair_southern_flair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_clock"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_decorative_shelves_geometric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_decorative_shelves_quilted"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_decorative_shelves_southern_flair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_endtable"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_sofa_geometric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_sofa_quilted"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_sofa_southern_flair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_stool"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:darkwood_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_acanthus"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_balustrade"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_border"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_chiseled_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_helix"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_meander"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_picket_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_picket_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar_doric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar_ionic"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar_starry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar_starry_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar_starry_doric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_pillar_starry_ionic"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_polished"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_subway_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_sun_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_victorian_bracket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_victorian_bracket_bow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_victorian_bracket_bow_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_victorian_bracket_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_victorian_bracket_scroll_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_victorian_bracket_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_victorian_bracket_star_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_chalcedony_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:deep_raw_chalcedony"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:desk_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:desk_brown_cluttered"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:desk_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:desk_green_cluttered"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_anchor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_anchor_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_anchor_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_anchor_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_anchor_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_apple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_apple_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_apple_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_apple_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_apple_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_apple_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_apple_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blackberry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blackberry_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blackberry_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blackberry_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blackberry_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blackberry_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blackberry_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blueberry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blueberry_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blueberry_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blueberry_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blueberry_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blueberry_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_blueberry_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bones"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bones_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bones_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bones_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bones_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bouquet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bouquet_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bouquet_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bouquet_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bouquet_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bouquet_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_bouquet_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_brown_mushroom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_brown_mushroom_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_brown_mushroom_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_brown_mushroom_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_brown_mushroom_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_brown_mushroom_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_brown_mushroom_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_green_grapes"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_green_grapes_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_green_grapes_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_green_grapes_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_green_grapes_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_green_grapes_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_green_grapes_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_lemon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_lemon_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_lemon_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_lemon_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_lemon_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_lemon_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_lemon_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_orange_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_orange_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_orange_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_orange_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_orange_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_orange_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_pear"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_pear_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_pear_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_pear_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_pear_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_pear_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_pear_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_plum"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_plum_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_plum_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_plum_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_plum_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_plum_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_plum_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_purple_grapes"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_purple_grapes_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_purple_grapes_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_purple_grapes_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_purple_grapes_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_purple_grapes_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_purple_grapes_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_red_mushroom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_red_mushroom_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_red_mushroom_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_red_mushroom_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_red_mushroom_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_red_mushroom_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_red_mushroom_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_strawberry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_strawberry_bottom_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_strawberry_bottom_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_strawberry_bottom_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_strawberry_top_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_strawberry_top_color"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:diamond_wallpaper_strawberry_top_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:dorado_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:dorado_cabinet_cluttered"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:drying_herbs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:dynasty_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_amethyst"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_bubblegum"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_charcoal"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_decor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_meadow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_periwinkle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_sunshine"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:endtable_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:envelope_stack"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:esperanca_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:eye_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fabric_bolts"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fence_shelf_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:filing_box"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fish_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fish_wallpaper_tropical"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:floral_berry_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:floral_berry_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:floral_berry_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:floral_border_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_carpet_crabapple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_carpet_poplar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_carpet_willow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_desk_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_candle_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_candle_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_candle_pastel_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_candle_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_candle_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_candle_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_pastel_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_plant"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_shelf_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flower_tea_kettle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_crabapple_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_fluorescent_maple_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_poplar_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:flowering_willow_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fluorescent_maple_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fly_agaric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fwish_armchair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fwish_bookcase"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:fwish_ottoman"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:garland_black_cat"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:garland_blossom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:garland_bunny"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:garland_polaroid_a"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:garland_polaroid_b"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:garland_starry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:garland_sunflower"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:general_store_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:ghost_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:ghost_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:ghost_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:ghost_wallpaper_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:ghost_wallpaper_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gingerbread_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gingerbread_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gingerbread_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gingerbread_bricks_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gingerbread_bricks_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gingerbread_bricks_top_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:glass_vase_of_flowers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:glowshroom_terrarium_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:glowshroom_terrarium_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:glowshroom_terrarium_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:glowshroom_terrarium_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:glowshroom_terrarium_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window_arch_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window_arch_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window_circle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window_pointed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window_radial_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window_radial_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:greenhouse_window_rounded"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gumball_machine_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gumball_machine_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:gumball_machine_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:halloween_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:halloween_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:halloween_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:halloween_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:ham_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hand_drill"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hanging_cloth"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hanging_plant_pot_flowers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hanging_plant_pot_grass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hanging_shelves_plants"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hanging_shelves_pottery"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hannish_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:havana_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:havana_cabinet_cluttered"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:heart_cake"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:heavenly_ornamental_array"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:honeycomb_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:hoppin_park_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:imperial_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:imperial_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:jam_jar_apricot"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:jam_jar_blueberry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:jam_jar_cherry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:jam_jar_honey"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:jam_jar_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:jam_jar_strawberry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:jam_jars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet_outer_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_counter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_counter_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_counter_outer_corner_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_counter_outer_corner_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_counter_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_cabinet_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_cabinet_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_cabinet_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_cabinet_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_cabinet_outer_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_counter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_counter_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_counter_outer_corner_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_counter_outer_corner_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_light_green_counter_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_cabinet_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_cabinet_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_cabinet_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_cabinet_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_cabinet_outer_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_counter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_counter_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_counter_outer_corner_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_counter_outer_corner_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_pink_counter_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_cabinet_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_cabinet_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_cabinet_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_cabinet_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_cabinet_outer_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_counter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_counter_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_counter_outer_corner_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_counter_outer_corner_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_purple_counter_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_cabinet_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_cabinet_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_cabinet_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_cabinet_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_cabinet_outer_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_counter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_counter_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_counter_outer_corner_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_counter_outer_corner_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_white_counter_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_cabinet_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_cabinet_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_cabinet_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_cabinet_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_cabinet_outer_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_counter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_counter_inner_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_counter_outer_corner_left"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_counter_outer_corner_right"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_yellow_counter_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lemon_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lily_hills_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lovely_love_seat_basic"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lovely_love_seat_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lunar_observatory_basket_of_papers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lunar_observatory_books"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lunar_observatory_globe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lunar_observatory_jar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lunar_observatory_pedestal_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:lunar_observatory_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:madonna_ottoman"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_acanthus"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_balustrade"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_border"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_chiseled_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_helix"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_meander"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_picket_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_picket_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_pillar_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_pillar_doric"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_pillar_ionic"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_polished"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_subway_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_sun_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tile_border"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tile_border_circle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tile_border_detailed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tile_chiseled"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tile_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tile_corner_circle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_victorian_bracket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_victorian_bracket_bow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_victorian_bracket_bow_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_victorian_bracket_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_victorian_bracket_scroll_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_victorian_bracket_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marble_victorian_bracket_star_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marigold_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marigold_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:marigold_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mermaid_dresser"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mermaid_pearl"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_cactus_set"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_flag_ace"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_flag_bi"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_flag_lesbian"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_flag_nonbinary"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_flag_pan"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_flag_rainbow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_flag_trans"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mini_hanging_terrariums"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mint_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mint_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mint_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:moon_decoration"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:moon_pendant"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:murex_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:murex_cabinet_cluttered"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mushroom_flat"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mushroom_jars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mushroom_terrarium_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:mushroom_terrarium_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:newspaper_pile_short"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:newspaper_pile_tall"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:nightstand_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:office_supplies_a"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:office_supplies_b"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_racing_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_sage_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:osson_pendant_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:paint_water_jar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pancake_stack"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:paper_pile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_bed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_bunny_plushie"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_stool"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastel_wardrobe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastry_display_case"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pastry_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pedestal_hk"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:picnic_basket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:picnic_basket_prepared"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pineapple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pink_striped_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pink_striped_wallpaper_lower_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pink_striped_wallpaper_upper_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:plant_ladder"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pok_ta_pok_hoop"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pok_ta_pok_hoop_snakes"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:polaroid_camera"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:polaroids_a"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:polaroids_b"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:polaroids_c"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:poplar_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:potion_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:pumpkin_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_pastel_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_pastel_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_pastel_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_pastel_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:puzzle_piece_table_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:raw_chalcedony"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:raw_marble"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:record_player_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:record_player_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:record_player_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:record_player_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:record_player_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:record_player_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:record_player_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_bed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_cap"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_tv"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_wardrobe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:red_mushroom_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_cafe_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_cafe_shelf_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_turquoise"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_rainbow_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_turquoise"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_toaster_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rialto_gold_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rialto_wallpaper_lower_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rialto_wallpaper_upper_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rito_wooden_books"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rose_end_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rose_end_table_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rosette_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rover_mug"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rover_stool"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:row_of_small_books"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:row_of_small_books_pastel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:row_of_small_books_pastel_shelved"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:row_of_small_books_shelved"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rubiks_cube"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:rubiks_cube_pastel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:safe_novakid"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:salt_pepper_shakers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sand_seal_plush_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sand_seal_plush_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sand_seal_plush_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:scattered_papers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:scissors_and_thread"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sea_gem_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:seaweed_planter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:seismic_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:seltzer_cans"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sewing_clutter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sewing_machine_antique"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sewing_mannequin"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sewing_table_with_tablecloth"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sketchbook_single"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sliced_bread"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:small_bookcase"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:small_bush"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:small_cauldron_set"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:small_glass_jars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:small_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:small_shelf_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:small_spice_jars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:spool_of_thread_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:spool_of_thread_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:spool_of_thread_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:spool_of_thread_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stack_of_books"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stack_of_books_tall"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stained_glass_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:starry_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:starry_wallpaper_lower_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:starry_wallpaper_upper_trim"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stars_pendant"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:steampunk_globe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:steampunk_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:striped_floral_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:striped_floral_wallpaper_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:striped_floral_wallpaper_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_crabapple_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_crabapple_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_flowering_crabapple_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_flowering_crabapple_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_flowering_poplar_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_flowering_poplar_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_flowering_willow_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_flowering_willow_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_fluorescent_maple_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_fluorescent_maple_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_poplar_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_poplar_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_sycamore_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_sycamore_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_willow_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:stripped_willow_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:subway_tiles_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:subway_tiles_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:subway_tiles_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:subway_tiles_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sweetheart_baking_set_bowl"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sweetheart_baking_set_ingredients"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sweetheart_counter_drawers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sweetheart_counter_left_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sweetheart_counter_right_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sweetheart_sink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sweetheart_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_bookshelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:sycamore_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:table"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:table_with_white_tablecloth"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_beige"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_fluorescent"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrey_town_planter_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tarrytown_stove"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tartan_yellow_wallpaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:teddy_bear"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:textile_block_chalcedony"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:textile_block_deep_chalcedony"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:textile_block_marble"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:textile_block_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tiles_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tiles_iridescent"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tiles_iridescent_small"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tiles_kitchen"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tiles_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tiles_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:tiles_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:traditional_radio"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:two_flower_pots"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:unliving_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:verdant_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:verdant_tile_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:verdant_tile_edge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:vial_stand"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:violet_screen"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:watering_can"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:watering_can_copper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wedding_arch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wicker_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_bookshelf_black_cat"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_bookshelf_bottles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_bookshelf_calico_cat"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_bookshelf_cobweb"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_bookshelf_vase"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_garden_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_log_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_vines"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_wainscoting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_window"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:willow_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wine_bottle_rack"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wine_bottles"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_block_bookshelf_pastel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_french_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_picket_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_picket_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_screen_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_victorian_bracket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_victorian_bracket_bow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_victorian_bracket_bow_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_victorian_bracket_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_victorian_bracket_scroll_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_victorian_bracket_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_victorian_bracket_star_scroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_window_divided"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:wooden_window_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:x_tile_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:x_tile_blue_inverse"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:x_tile_gray"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:x_tile_gray_inverse"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:x_tile_terracotta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:x_tile_terracotta_inverse"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:yellow_notepad"
+		}
+	]
+}

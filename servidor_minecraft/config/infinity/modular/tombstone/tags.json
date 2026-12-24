@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "tombstone:dead_corals"
+		},
+		{
+			"weight": 1.0,
+			"key": "tombstone:decorative_graves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tombstone:grave_marbles"
+		},
+		{
+			"weight": 1.0,
+			"key": "tombstone:graves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tombstone:living_corals"
+		},
+		{
+			"weight": 1.0,
+			"key": "tombstone:non_sturdy_placable_surfaces"
+		},
+		{
+			"weight": 1.0,
+			"key": "tombstone:player_graves"
+		}
+	]
+}

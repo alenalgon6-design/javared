@@ -1,0 +1,564 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "jeg:abstract_gun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:advanced_firearm_blueprint"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:air_strike_flare"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ammo_box"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ammo_pouch"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:angled_grip"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:assault_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:atlantean_spear"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:badge_pack"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:basalt_brimstone_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:blackstone_brimstone_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:blaze_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:blossom_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:blueprint_workbench"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:bolt_action_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:boo_nest"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:boo_spawn_honeycomb"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:boohive"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:book_of_psalms"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:bright_dynamic_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:brimstone_crystal"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:brimstone_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:burst_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:chainsaw"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:circuit_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:classic_spray_can"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:combat_pistol"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:combat_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:combat_scope"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:compound_bow"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:creeper_birthday_party_badge"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:custom_smg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:deepslate_scrap_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:double_barrel_shotgun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:drum_mag"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:dummy_tommy"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:dynamic_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ectoplasm"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:explosive_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:explosive_muzzle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:extended_mag"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:finger_gun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:firearm_blueprint"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flamethrower"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flare"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flare_gun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flashlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ghoul_spawn_talisman"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:golden_spray_can"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:grenade"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:grenade_launcher"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunmetal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunmetal_grit"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunmetal_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunmetal_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunmetal_workbench"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_drowned_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_ghoul_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_husk_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_piglin_brute_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_piglin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_pillager_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_skeleton_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_stray_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_vindicator_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_wither_skeleton_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_zombie_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_zombie_villager_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunner_zombified_piglin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunnite_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunnite_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:gunnite_workbench"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:handmade_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:headpoppper_badge"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:hollenfire_mk2"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:holographic_sight"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:holy_shotgun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:hypersonic_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:infantry_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:jackhammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:laser_pointer"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:light_grip"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:light_machine_gun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:light_stock"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:makeshift_stock"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:minigun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:molotov_cocktail"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:monocle_sight"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:phantom_gunner_bait"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:phantom_gunner_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:pistol_ammo"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:pocket_bubble"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:primitive_bow"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:pump_shotgun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:raw_brimstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:recycler"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:reflex_sight"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:repair_kit"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:repeating_shotgun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:revolver"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:rifle_ammo"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:rocket"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:rocket_launcher"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:rusty_striker"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:schematic_station"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:scrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:scrap_bin"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:scrap_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:scrap_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:scrap_workbench"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:semi_auto_pistol"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:semi_auto_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:service_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:shotgun_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:silencer"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:skin_crate"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:smoke_grenade"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:soul_treat"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:soulhunter_mk2"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:spectre_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:stun_grenade"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:subsonic_rifle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:supersonic_shotgun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:supply_drop_crate"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:tactical_stock"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:tech_trash"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:telescopic_sight"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:terror_armada_flare"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:terror_horn"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:terror_phantom_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:toy_spray_can"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:trickshot_badge"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:trumpet"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:typhoonee"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:under_barrel_launcher"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:vertical_grip"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:water_bomb"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:waterpipe_shotgun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:weighted_stock"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:whiteout_spray_can"
+		}
+	]
+}

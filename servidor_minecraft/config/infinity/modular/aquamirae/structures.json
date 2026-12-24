@@ -1,0 +1,115 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"weight": 10,
+								"minCount": 1,
+								"type": "minecraft:pillager",
+								"maxCount": 2
+							},
+							{
+								"weight": 5,
+								"minCount": 1,
+								"type": "minecraft:vindicator",
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"step": "top_layer_modification",
+				"id": "aquamirae:pirate_outpost"
+			},
+			"weight": 1.0,
+			"key": "aquamirae:pirate_outpost"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "aquamirae:pirate_shelter"
+			},
+			"weight": 1.0,
+			"key": "aquamirae:pirate_shelter"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"weight": 10,
+								"minCount": 1,
+								"type": "minecraft:pillager",
+								"maxCount": 2
+							},
+							{
+								"weight": 5,
+								"minCount": 1,
+								"type": "minecraft:vindicator",
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"step": "top_layer_modification",
+				"id": "aquamirae:pirate_ship"
+			},
+			"weight": 1.0,
+			"key": "aquamirae:pirate_ship"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "aquamirae:shipwreck"
+			},
+			"weight": 1.0,
+			"key": "aquamirae:shipwreck"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"ambient": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"weight": 10,
+								"minCount": 1,
+								"type": "aquamirae:golden_moth",
+								"maxCount": 2
+							}
+						]
+					}
+				},
+				"step": "fluid_springs",
+				"id": "aquamirae:surface/arch"
+			},
+			"weight": 1.0,
+			"key": "aquamirae:surface/arch"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "fluid_springs",
+				"id": "aquamirae:surface/spiral"
+			},
+			"weight": 1.0,
+			"key": "aquamirae:surface/spiral"
+		}
+	]
+}

@@ -1,0 +1,1292 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aegirocassis_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aegirocassis_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aethophyllum"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aethophyllum_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aged_feather"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:anvil_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:archaeosigillaria"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:arm_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:asphalt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:baby_aegirocassis_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:bennettitales"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:bennettitales_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:black_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:blue_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:boar_tooth_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:boomerang_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachyphyllum"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachyphyllum_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:bristle_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brown_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:calamophyton"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:calamophyton_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cenozoic_banner_pattern"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cenozoic_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cladophlebis"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cobbled_fossilized_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cobbled_fossilized_bone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cobbled_fossilized_bone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:coelacanthus_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:coelacanthus_roe"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:coelacanthus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cooksonia"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cooksonia_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cranium_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:creative_lock"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:crooked_beak_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cyan_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cycad_crown"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cycad_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cycad_seedling"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:cycad_stem"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:delitzschala_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:delitzschala_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:delitzschala_stalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dirt_on_a_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:doomsurf_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dromaeosaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dromaeosaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_chest_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dryophyllum_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dubious_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dunkleosteus_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dunkleosteus_sac"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dunkleosteus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fish_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:flat_back_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:flipper_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:floralite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:floralite_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:floralite_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_bone_bark"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_bone_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_bone_rod"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_bone_row"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_bone_spike"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_bone_vertebra"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_skull"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_skull_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fossilized_skull_soul_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:fury_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_chest_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_fruit"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:gluttonous_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:golden_ginkgo_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:golden_ginkgo_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:gray_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:green_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:grug_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:guangdedendron"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:guangdedendron_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:guillotine_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:hanging_lepidodendron_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:hibbertopterus_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:hibbertopterus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:holocene_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:horsetail"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:imperative_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:impervious_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish_roe"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kaprosuchus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kaprosuchus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_bottle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_nymph_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_nymph_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:large_horsetail"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:large_prototaxites_nub"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:leefructus"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:leefructus_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_chest_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_cone"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lepidodendron_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:leptictidium_embryo"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:leptictidium_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:light_blue_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:light_gray_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lime_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lobe_finned_fish_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lobe_finned_fish_roe"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lobe_finned_fish_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:luca"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:machine_parts"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:magenta_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:meltdown_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mesonite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mesonite_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mesonite_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mesozoic_banner_pattern"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mesozoic_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_chest_boat"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_hanging_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metasequoia_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus_embryo"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mosasaurus_embryo"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mosasaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:moss_layer"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mossy_dirt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mossy_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mossy_lepidodendron_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mossy_lepidodendron_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:neomariopteris"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:onchopristis_sac"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:onchopristis_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ooze_banner_pattern"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:orange_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:organic_ooze"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:paleopedia"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:paleostone"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:paleostone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:paleostone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:paleozoic_banner_pattern"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:paleozoic_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_cambrian"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_carboniferous"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_cretaceous"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_devonian"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_holocene"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_jurassic"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_neogene"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_ordovician"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_paleogene"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_permian"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_quaternary"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_silurian"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:period_triassic"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:petrified_bush"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:petrified_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:petrified_luca"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:petrified_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pink_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:plant_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:plow_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:plumage_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:polished_petrified_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:polished_petrified_wood_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:polished_petrified_wood_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:polished_petrified_wood_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:polished_petrified_wood_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_embryo"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:prickly_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:prototaxites"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:prototaxites_cluster"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:prototaxites_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:prototaxites_nub"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pterodactylus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pterodactylus_pot"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pterodactylus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pummel_and_snatch_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:purple_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:quillwort"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:quillwort_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:raiguenrayun"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:raiguenrayun_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:red_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:rhynia"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:rhynia_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:rugose_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:runner_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:saw_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus_sac"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_dryophyllum_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_dryophyllum_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_ginkgo_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_ginkgo_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_lepidodendron_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_lepidodendron_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_metasequoia_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stripped_metasequoia_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:surge_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:talpanas_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:talpanas_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tar_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tarifying_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tartuosteus_roe"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tartuosteus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:telecrex_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:telecrex_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tempskya"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tempskya_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:thermal_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tinted_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:transmogrifier"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:trunk_mouse_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:unicorn_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:unknown_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:unknown_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:unusual_prehistory"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:white_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:wing_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:yellow_reinforced_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:zhangsolva_bloom"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:zhangsolva_fossil"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:zhangsolva_spawn_egg"
+		}
+	]
+}

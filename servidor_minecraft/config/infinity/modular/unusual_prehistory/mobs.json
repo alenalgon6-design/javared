@@ -1,0 +1,256 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:aegirocassis"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus"
+		},
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:coelacanthus"
+		},
+		{
+			"data": {
+				"Category": "ambient"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:delitzschala"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:dromaeosaurus"
+		},
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:dunkleosteus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:grug"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:hibbertopterus"
+		},
+		{
+			"data": {
+				"Category": "water_ambient"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:kaprosuchus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_nymph"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:leptictidium"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze"
+		},
+		{
+			"data": {
+				"Category": "water_ambient"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:lobe_finned_fish"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus"
+		},
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:mosasaurus"
+		},
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:onchopristis"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:pterodactylus"
+		},
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:talpanas"
+		},
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:tartuosteus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:telecrex"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:unicorn"
+		},
+		{
+			"data": {
+				"Category": "ambient"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:zhangsolva"
+		}
+	]
+}

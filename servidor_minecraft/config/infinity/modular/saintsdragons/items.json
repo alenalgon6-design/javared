@@ -1,0 +1,440 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ancient_dragonite_fragment"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:arrow_of_venom"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:bleeding_bolt_music_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_armor_set_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_katana"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:bucket_of_moop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cooked_moop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cooked_mossback"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:creative_dragon_gender_wand"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:creative_dragon_tame_meal"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:creative_dragon_variant_brush"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:deepslate_worldroot_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_controller"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_flesh"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_nucleus"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_nucleus_particle_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_pellucida"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_swarm_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconic_codex"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconic_crucible"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_binder_core"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_binder_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_brush"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_encounter_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_scale_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_seal_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonheart_alloy"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonheart_alloy_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonheart_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonheart_chunk"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonheart_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_armor_set_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:golden_dragon_brush"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:hearty_dragon_meal"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_incubator_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_tooth"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_wing_hide"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_octopus_plushie"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_the_merchant_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:latcher_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:moop_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_music_music_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:potion_of_searing"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:potion_of_tideguard"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_wing_hide"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_wingtalon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raw_moop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raw_mossback"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raw_worldroot"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raw_worldroot_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:scale_plucker"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:searing_coal"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_binder"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_spine"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:water_splash_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:whettled_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:winged_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:worldroot_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:worldroot_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:worldroot_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:worldroot_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:worldroot_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:worldroot_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:worldroot_sword"
+		}
+	]
+}

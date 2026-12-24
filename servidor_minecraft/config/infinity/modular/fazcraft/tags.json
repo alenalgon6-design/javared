@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "fazcraft:blocks/arcades"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:concrete_tag"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:handunit_variant"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lockable_blocks"
+		}
+	]
+}

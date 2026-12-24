@@ -1,0 +1,392 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:angel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:angel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:angel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:angel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:angel_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:arclight_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:assassin_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:assassin_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:assassin_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:assassin_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:bloodstone_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_battle_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:cryorium_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:deepslate_arclight_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:deepslate_bloodstone_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:deepslate_cryorium_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:jade_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:knight_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:knight_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:knight_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:knight_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_glaive"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:moonlight_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:sculk_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:steel_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:steel_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:steel_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "epicpaladins:steel_template"
+		}
+	]
+}

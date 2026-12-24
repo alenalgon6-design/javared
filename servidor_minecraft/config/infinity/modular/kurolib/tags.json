@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "kurolib:floor_trash"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:non_spread_409"
+		}
+	]
+}

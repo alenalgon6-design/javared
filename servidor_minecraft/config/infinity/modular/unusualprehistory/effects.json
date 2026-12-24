@@ -1,0 +1,49 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 6188954,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "unusualprehistory:brachi_protection"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 8171462,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "unusualprehistory:health_reduction"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 12984095,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "unusualprehistory:pachys_might"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 15788513,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "unusualprehistory:prevent_click"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 15788513,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "unusualprehistory:screen_shake"
+		}
+	]
+}

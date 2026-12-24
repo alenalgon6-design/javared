@@ -1,0 +1,16 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "enderite:ender_crystal_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_boots_walks_faster_on_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:needs_enderite_tool"
+		}
+	]
+}

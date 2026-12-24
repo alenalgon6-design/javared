@@ -1,0 +1,657 @@
+{
+	"nether2": {
+		"sound_duration": 6075,
+		"sound_id": "disc.minecraft.nether2",
+		"sound_sub": "infinity:subtitles.disc.minecraft.nether2"
+	},
+	"music_disc_mx": {
+		"sound_duration": 2850,
+		"sound_id": "disc.boh.music_disc_mx",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_mx"
+	},
+	"kainvinosec_shadows_falling_in_lush_forests": {
+		"sound_duration": 1690,
+		"sound_id": "disc.meetyourfight.kainvinosec_shadows_falling_in_lush_forests",
+		"sound_sub": "infinity:subtitles.disc.meetyourfight.kainvinosec_shadows_falling_in_lush_forests"
+	},
+	"nether3": {
+		"sound_duration": 4789,
+		"sound_id": "disc.minecraft.nether3",
+		"sound_sub": "infinity:subtitles.disc.minecraft.nether3"
+	},
+	"the_queen": {
+		"sound_duration": 4030,
+		"sound_id": "disc.antarchy.the_queen",
+		"sound_sub": "infinity:subtitles.disc.antarchy.the_queen"
+	},
+	"nether1": {
+		"sound_duration": 5189,
+		"sound_id": "disc.minecraft.nether1",
+		"sound_sub": "infinity:subtitles.disc.minecraft.nether1"
+	},
+	"axolotl": {
+		"sound_duration": 6062,
+		"sound_id": "disc.minecraft.axolotl",
+		"sound_sub": "infinity:subtitles.disc.minecraft.axolotl"
+	},
+	"blizzard_theme": {
+		"sound_duration": 3049,
+		"sound_id": "disc.aquamirae.blizzard_theme",
+		"sound_sub": "infinity:subtitles.disc.aquamirae.blizzard_theme"
+	},
+	"nether4": {
+		"sound_duration": 5600,
+		"sound_id": "disc.minecraft.nether4",
+		"sound_sub": "infinity:subtitles.disc.minecraft.nether4"
+	},
+	"music_disc_sonic_cd_boss": {
+		"sound_duration": 1625,
+		"sound_id": "disc.boh.music_disc_sonic_cd_boss",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_sonic_cd_boss"
+	},
+	"maledictus_theme": {
+		"sound_duration": 4095,
+		"sound_id": "disc.cataclysm.maledictus_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.maledictus_theme"
+	},
+	"ashlord": {
+		"sound_duration": 2160,
+		"sound_id": "disc.block_factorys_bosses.ashlord",
+		"sound_sub": "infinity:subtitles.disc.block_factorys_bosses.ashlord"
+	},
+	"crescent_dunes": {
+		"sound_duration": 4966,
+		"sound_id": "disc.minecraft.crescent_dunes",
+		"sound_sub": "infinity:subtitles.disc.minecraft.crescent_dunes"
+	},
+	"skor": {
+		"sound_duration": 626,
+		"sound_id": "disc.block_factorys_bosses.skor",
+		"sound_sub": "infinity:subtitles.disc.block_factorys_bosses.skor"
+	},
+	"lux": {
+		"sound_duration": 4854,
+		"sound_id": "disc.alexscaves.lux",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.lux"
+	},
+	"music_disc_touchtone": {
+		"sound_duration": 5656,
+		"sound_id": "disc.boh.music_disc_touchtone",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_touchtone"
+	},
+	"calm1": {
+		"sound_duration": 5210,
+		"sound_id": "disc.minecraft.calm1",
+		"sound_sub": "infinity:subtitles.disc.minecraft.calm1"
+	},
+	"calm2": {
+		"sound_duration": 4031,
+		"sound_id": "disc.minecraft.calm2",
+		"sound_sub": "infinity:subtitles.disc.minecraft.calm2"
+	},
+	"a_familiar_room": {
+		"sound_duration": 4823,
+		"sound_id": "disc.minecraft.a_familiar_room",
+		"sound_sub": "infinity:subtitles.disc.minecraft.a_familiar_room"
+	},
+	"calm3": {
+		"sound_duration": 4595,
+		"sound_id": "disc.minecraft.calm3",
+		"sound_sub": "infinity:subtitles.disc.minecraft.calm3"
+	},
+	"music_disc_heaven_says": {
+		"sound_duration": 2419,
+		"sound_id": "disc.boh.music_disc_heaven_says",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_heaven_says"
+	},
+	"tarifying_disc": {
+		"sound_duration": 5169,
+		"sound_id": "disc.unusual_prehistory.tarifying_disc",
+		"sound_sub": "infinity:subtitles.disc.unusual_prehistory.tarifying_disc"
+	},
+	"enderguardian_theme": {
+		"sound_duration": 4786,
+		"sound_id": "disc.cataclysm.enderguardian_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.enderguardian_theme"
+	},
+	"piano1": {
+		"sound_duration": 1362,
+		"sound_id": "disc.minecraft.piano1",
+		"sound_sub": "infinity:subtitles.disc.minecraft.piano1"
+	},
+	"piano2": {
+		"sound_duration": 1794,
+		"sound_id": "disc.minecraft.piano2",
+		"sound_sub": "infinity:subtitles.disc.minecraft.piano2"
+	},
+	"piano3": {
+		"sound_duration": 5617,
+		"sound_id": "disc.minecraft.piano3",
+		"sound_sub": "infinity:subtitles.disc.minecraft.piano3"
+	},
+	"comforting_memories": {
+		"sound_duration": 5504,
+		"sound_id": "disc.minecraft.comforting_memories",
+		"sound_sub": "infinity:subtitles.disc.minecraft.comforting_memories"
+	},
+	"stand_tall": {
+		"sound_duration": 6168,
+		"sound_id": "disc.minecraft.stand_tall",
+		"sound_sub": "infinity:subtitles.disc.minecraft.stand_tall"
+	},
+	"cloud_golem_music_stereo": {
+		"sound_duration": 3536,
+		"sound_id": "disc.legendary_monsters.cloud_golem_music_stereo",
+		"sound_sub": "infinity:subtitles.disc.legendary_monsters.cloud_golem_music_stereo"
+	},
+	"so_below": {
+		"sound_duration": 6376,
+		"sound_id": "disc.minecraft.so_below",
+		"sound_sub": "infinity:subtitles.disc.minecraft.so_below"
+	},
+	"pummel_and_snatch_disc": {
+		"sound_duration": 1836,
+		"sound_id": "disc.unusual_prehistory.pummel_and_snatch_disc",
+		"sound_sub": "infinity:subtitles.disc.unusual_prehistory.pummel_and_snatch_disc"
+	},
+	"ray": {
+		"sound_duration": 3375,
+		"sound_id": "disc.alexscaves.ray",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.ray"
+	},
+	"music_disc_smashing_windshields": {
+		"sound_duration": 4332,
+		"sound_id": "disc.boh.music_disc_smashing_windshields",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_smashing_windshields"
+	},
+	"hal3": {
+		"sound_duration": 3821,
+		"sound_id": "disc.minecraft.hal3",
+		"sound_sub": "infinity:subtitles.disc.minecraft.hal3"
+	},
+	"dulcet": {
+		"sound_duration": 3438,
+		"sound_id": "disc.alexscaves.dulcet",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.dulcet"
+	},
+	"hal4": {
+		"sound_duration": 5105,
+		"sound_id": "disc.minecraft.hal4",
+		"sound_sub": "infinity:subtitles.disc.minecraft.hal4"
+	},
+	"music_disc_day": {
+		"sound_duration": 3659,
+		"sound_id": "disc.boh.music_disc_day",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_day"
+	},
+	"wormboss": {
+		"sound_duration": 6258,
+		"sound_id": "disc.alexsmobs.wormboss",
+		"sound_sub": "infinity:subtitles.disc.alexsmobs.wormboss"
+	},
+	"jack_in_the_box_music": {
+		"sound_duration": 296,
+		"sound_id": "disc.geckolib.jack_in_the_box_music",
+		"sound_sub": "infinity:subtitles.disc.geckolib.jack_in_the_box_music"
+	},
+	"music_disc_promise": {
+		"sound_duration": 5600,
+		"sound_id": "disc.boh.music_disc_promise",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_promise"
+	},
+	"tasty": {
+		"sound_duration": 3661,
+		"sound_id": "disc.alexscaves.tasty",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.tasty"
+	},
+	"sirok": {
+		"sound_duration": 709,
+		"sound_id": "disc.block_factorys_bosses.sirok",
+		"sound_sub": "infinity:subtitles.disc.block_factorys_bosses.sirok"
+	},
+	"ignis_theme_1": {
+		"sound_duration": 4504,
+		"sound_id": "disc.cataclysm.ignis_theme_1",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.ignis_theme_1"
+	},
+	"ignis_theme_2": {
+		"sound_duration": 3323,
+		"sound_id": "disc.cataclysm.ignis_theme_2",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.ignis_theme_2"
+	},
+	"the_cataclysmfarer": {
+		"sound_duration": 3724,
+		"sound_id": "disc.cataclysm.the_cataclysmfarer",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.the_cataclysmfarer"
+	},
+	"nuance2": {
+		"sound_duration": 1396,
+		"sound_id": "disc.minecraft.nuance2",
+		"sound_sub": "infinity:subtitles.disc.minecraft.nuance2"
+	},
+	"boss": {
+		"sound_duration": 6883,
+		"sound_id": "disc.minecraft.boss",
+		"sound_sub": "infinity:subtitles.disc.minecraft.boss"
+	},
+	"nuance1": {
+		"sound_duration": 1221,
+		"sound_id": "disc.minecraft.nuance1",
+		"sound_sub": "infinity:subtitles.disc.minecraft.nuance1"
+	},
+	"music_disc_enigma": {
+		"sound_duration": 2203,
+		"sound_id": "disc.boh.music_disc_enigma",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_enigma"
+	},
+	"daze": {
+		"sound_duration": 3828,
+		"sound_id": "disc.alexsmobs.daze",
+		"sound_sub": "infinity:subtitles.disc.alexsmobs.daze"
+	},
+	"idyll": {
+		"sound_duration": 3285,
+		"sound_id": "disc.antarchy.idyll",
+		"sound_sub": "infinity:subtitles.disc.antarchy.idyll"
+	},
+	"forgotten_tides": {
+		"sound_duration": 5052,
+		"sound_id": "disc.alexscaves.forgotten_tides",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.forgotten_tides"
+	},
+	"guifrog_frog_punch": {
+		"sound_duration": 4408,
+		"sound_id": "disc.meetyourfight.guifrog_frog_punch",
+		"sound_sub": "infinity:subtitles.disc.meetyourfight.guifrog_frog_punch"
+	},
+	"ignis_theme_3": {
+		"sound_duration": 2761,
+		"sound_id": "disc.cataclysm.ignis_theme_3",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.ignis_theme_3"
+	},
+	"pinpinneon_place_your_bet-life_on_red": {
+		"sound_duration": 4199,
+		"sound_id": "disc.meetyourfight.pinpinneon_place_your_bet-life_on_red",
+		"sound_sub": "infinity:subtitles.disc.meetyourfight.pinpinneon_place_your_bet-life_on_red"
+	},
+	"dance_music": {
+		"sound_duration": 76,
+		"sound_id": "disc.refurbished_furniture.dance_music",
+		"sound_sub": "infinity:subtitles.disc.refurbished_furniture.dance_music"
+	},
+	"forsaken_drownage": {
+		"sound_duration": 3083,
+		"sound_id": "disc.aquamirae.forsaken_drownage",
+		"sound_sub": "infinity:subtitles.disc.aquamirae.forsaken_drownage"
+	},
+	"lucid_lullaby": {
+		"sound_duration": 3051,
+		"sound_id": "disc.antarchy.lucid_lullaby",
+		"sound_sub": "infinity:subtitles.disc.antarchy.lucid_lullaby"
+	},
+	"inversion_layer": {
+		"sound_duration": 4699,
+		"sound_id": "disc.antarchy.inversion_layer",
+		"sound_sub": "infinity:subtitles.disc.antarchy.inversion_layer"
+	},
+	"scylla_theme": {
+		"sound_duration": 4384,
+		"sound_id": "disc.cataclysm.scylla_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.scylla_theme"
+	},
+	"thime": {
+		"sound_duration": 6282,
+		"sound_id": "disc.alexsmobs.thime",
+		"sound_sub": "infinity:subtitles.disc.alexsmobs.thime"
+	},
+	"alloy_allure": {
+		"sound_duration": 4321,
+		"sound_id": "disc.alexscaves.alloy_allure",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.alloy_allure"
+	},
+	"wistful_wanderings": {
+		"sound_duration": 1322,
+		"sound_id": "disc.antarchy.wistful_wanderings",
+		"sound_sub": "infinity:subtitles.disc.antarchy.wistful_wanderings"
+	},
+	"arid_reverie": {
+		"sound_duration": 2616,
+		"sound_id": "disc.alexscaves.arid_reverie",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.arid_reverie"
+	},
+	"floating_dream": {
+		"sound_duration": 4104,
+		"sound_id": "disc.minecraft.floating_dream",
+		"sound_sub": "infinity:subtitles.disc.minecraft.floating_dream"
+	},
+	"harbinger_theme": {
+		"sound_duration": 4140,
+		"sound_id": "disc.cataclysm.harbinger_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.harbinger_theme"
+	},
+	"yeti_intro": {
+		"sound_duration": 589,
+		"sound_id": "disc.block_factorys_bosses.yeti_intro",
+		"sound_sub": "infinity:subtitles.disc.block_factorys_bosses.yeti_intro"
+	},
+	"shuniji": {
+		"sound_duration": 4883,
+		"sound_id": "disc.minecraft.shuniji",
+		"sound_sub": "infinity:subtitles.disc.minecraft.shuniji"
+	},
+	"music_disc_hunger": {
+		"sound_duration": 2733,
+		"sound_id": "disc.boh.music_disc_hunger",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_hunger"
+	},
+	"infinite_amethyst": {
+		"sound_duration": 5435,
+		"sound_id": "disc.minecraft.infinite_amethyst",
+		"sound_sub": "infinity:subtitles.disc.minecraft.infinite_amethyst"
+	},
+	"chrysopoeia": {
+		"sound_duration": 6068,
+		"sound_id": "disc.minecraft.chrysopoeia",
+		"sound_sub": "infinity:subtitles.disc.minecraft.chrysopoeia"
+	},
+	"hope_instilled": {
+		"sound_duration": 6409,
+		"sound_id": "disc.ivory.hope_instilled",
+		"sound_sub": "infinity:subtitles.disc.ivory.hope_instilled"
+	},
+	"monstrosity_theme": {
+		"sound_duration": 4864,
+		"sound_id": "disc.cataclysm.monstrosity_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.monstrosity_theme"
+	},
+	"venenatus": {
+		"sound_duration": 3744,
+		"sound_id": "disc.antarchy.venenatus",
+		"sound_sub": "infinity:subtitles.disc.antarchy.venenatus"
+	},
+	"dragon_fish": {
+		"sound_duration": 7444,
+		"sound_id": "disc.minecraft.dragon_fish",
+		"sound_sub": "infinity:subtitles.disc.minecraft.dragon_fish"
+	},
+	"helvar": {
+		"sound_duration": 590,
+		"sound_id": "disc.block_factorys_bosses.helvar",
+		"sound_sub": "infinity:subtitles.disc.block_factorys_bosses.helvar"
+	},
+	"monkey_warhol_magnum": {
+		"sound_duration": 1818,
+		"sound_id": "disc.meetyourfight.monkey_warhol_magnum",
+		"sound_sub": "infinity:subtitles.disc.meetyourfight.monkey_warhol_magnum"
+	},
+	"cloud_golem_music": {
+		"sound_duration": 3536,
+		"sound_id": "disc.legendary_monsters.cloud_golem_music",
+		"sound_sub": "infinity:subtitles.disc.legendary_monsters.cloud_golem_music"
+	},
+	"echo_in_the_wind": {
+		"sound_duration": 5923,
+		"sound_id": "disc.minecraft.echo_in_the_wind",
+		"sound_sub": "infinity:subtitles.disc.minecraft.echo_in_the_wind"
+	},
+	"music_disc_whitenoiz": {
+		"sound_duration": 1679,
+		"sound_id": "disc.boh.music_disc_whitenoiz",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_whitenoiz"
+	},
+	"menu4": {
+		"sound_duration": 4895,
+		"sound_id": "disc.minecraft.menu4",
+		"sound_sub": "infinity:subtitles.disc.minecraft.menu4"
+	},
+	"an_ordinary_day": {
+		"sound_duration": 6627,
+		"sound_id": "disc.minecraft.an_ordinary_day",
+		"sound_sub": "infinity:subtitles.disc.minecraft.an_ordinary_day"
+	},
+	"menu3": {
+		"sound_duration": 3652,
+		"sound_id": "disc.minecraft.menu3",
+		"sound_sub": "infinity:subtitles.disc.minecraft.menu3"
+	},
+	"menu2": {
+		"sound_duration": 3672,
+		"sound_id": "disc.minecraft.menu2",
+		"sound_sub": "infinity:subtitles.disc.minecraft.menu2"
+	},
+	"menu1": {
+		"sound_duration": 3891,
+		"sound_id": "disc.minecraft.menu1",
+		"sound_sub": "infinity:subtitles.disc.minecraft.menu1"
+	},
+	"music_disc_tallyhall": {
+		"sound_duration": 3546,
+		"sound_id": "disc.boh.music_disc_tallyhall",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_tallyhall"
+	},
+	"leviathan_theme": {
+		"sound_duration": 5824,
+		"sound_id": "disc.cataclysm.leviathan_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.leviathan_theme"
+	},
+	"leviathan_theme_1": {
+		"sound_duration": 2687,
+		"sound_id": "disc.cataclysm.leviathan_theme_1",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.leviathan_theme_1"
+	},
+	"leviathan_theme_2": {
+		"sound_duration": 3455,
+		"sound_id": "disc.cataclysm.leviathan_theme_2",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.leviathan_theme_2"
+	},
+	"fusion": {
+		"sound_duration": 4751,
+		"sound_id": "disc.alexscaves.fusion",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.fusion"
+	},
+	"music_disc_neutral01": {
+		"sound_duration": 4875,
+		"sound_id": "disc.boh.music_disc_neutral01",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_neutral01"
+	},
+	"mossback_music": {
+		"sound_duration": 859,
+		"sound_id": "disc.saintsdragons.mossback_music",
+		"sound_sub": "infinity:subtitles.disc.saintsdragons.mossback_music"
+	},
+	"inverted_inferno": {
+		"sound_duration": 3395,
+		"sound_id": "disc.antarchy.inverted_inferno",
+		"sound_sub": "infinity:subtitles.disc.antarchy.inverted_inferno"
+	},
+	"ignis_theme": {
+		"sound_duration": 6706,
+		"sound_id": "disc.cataclysm.ignis_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.ignis_theme"
+	},
+	"wending": {
+		"sound_duration": 6294,
+		"sound_id": "disc.minecraft.wending",
+		"sound_sub": "infinity:subtitles.disc.minecraft.wending"
+	},
+	"ancestry": {
+		"sound_duration": 6870,
+		"sound_id": "disc.minecraft.ancestry",
+		"sound_sub": "infinity:subtitles.disc.minecraft.ancestry"
+	},
+	"ice_maze_theme_2": {
+		"sound_duration": 1169,
+		"sound_id": "disc.aquamirae.ice_maze_theme_2",
+		"sound_sub": "infinity:subtitles.disc.aquamirae.ice_maze_theme_2"
+	},
+	"creative3": {
+		"sound_duration": 7233,
+		"sound_id": "disc.minecraft.creative3",
+		"sound_sub": "infinity:subtitles.disc.minecraft.creative3"
+	},
+	"one_more_day": {
+		"sound_duration": 5570,
+		"sound_id": "disc.minecraft.one_more_day",
+		"sound_sub": "infinity:subtitles.disc.minecraft.one_more_day"
+	},
+	"creative4": {
+		"sound_duration": 6190,
+		"sound_id": "disc.minecraft.creative4",
+		"sound_sub": "infinity:subtitles.disc.minecraft.creative4"
+	},
+	"creative5": {
+		"sound_duration": 9940,
+		"sound_id": "disc.minecraft.creative5",
+		"sound_sub": "infinity:subtitles.disc.minecraft.creative5"
+	},
+	"creative6": {
+		"sound_duration": 10300,
+		"sound_id": "disc.minecraft.creative6",
+		"sound_sub": "infinity:subtitles.disc.minecraft.creative6"
+	},
+	"haywire": {
+		"sound_duration": 2281,
+		"sound_id": "disc.antarchy.haywire",
+		"sound_sub": "infinity:subtitles.disc.antarchy.haywire"
+	},
+	"labyrinthine": {
+		"sound_duration": 6492,
+		"sound_id": "disc.minecraft.labyrinthine",
+		"sound_sub": "infinity:subtitles.disc.minecraft.labyrinthine"
+	},
+	"creative1": {
+		"sound_duration": 7658,
+		"sound_id": "disc.minecraft.creative1",
+		"sound_sub": "infinity:subtitles.disc.minecraft.creative1"
+	},
+	"hal1": {
+		"sound_duration": 4183,
+		"sound_id": "disc.minecraft.hal1",
+		"sound_sub": "infinity:subtitles.disc.minecraft.hal1"
+	},
+	"creative2": {
+		"sound_duration": 6641,
+		"sound_id": "disc.minecraft.creative2",
+		"sound_sub": "infinity:subtitles.disc.minecraft.creative2"
+	},
+	"left_to_bloom": {
+		"sound_duration": 6859,
+		"sound_id": "disc.minecraft.left_to_bloom",
+		"sound_sub": "infinity:subtitles.disc.minecraft.left_to_bloom"
+	},
+	"hal2": {
+		"sound_duration": 3760,
+		"sound_id": "disc.minecraft.hal2",
+		"sound_sub": "infinity:subtitles.disc.minecraft.hal2"
+	},
+	"remnant_theme": {
+		"sound_duration": 4246,
+		"sound_id": "disc.cataclysm.remnant_theme",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.remnant_theme"
+	},
+	"whistling_void": {
+		"sound_duration": 4597,
+		"sound_id": "disc.antarchy.whistling_void",
+		"sound_sub": "infinity:subtitles.disc.antarchy.whistling_void"
+	},
+	"credits": {
+		"sound_duration": 12060,
+		"sound_id": "disc.minecraft.credits",
+		"sound_sub": "infinity:subtitles.disc.minecraft.credits"
+	},
+	"april_fools_music_box": {
+		"sound_duration": 1241,
+		"sound_id": "disc.alexsmobs.april_fools_music_box",
+		"sound_sub": "infinity:subtitles.disc.alexsmobs.april_fools_music_box"
+	},
+	"bromeliad": {
+		"sound_duration": 6245,
+		"sound_id": "disc.minecraft.bromeliad",
+		"sound_sub": "infinity:subtitles.disc.minecraft.bromeliad"
+	},
+	"firebugs": {
+		"sound_duration": 6254,
+		"sound_id": "disc.minecraft.firebugs",
+		"sound_sub": "infinity:subtitles.disc.minecraft.firebugs"
+	},
+	"end": {
+		"sound_duration": 18090,
+		"sound_id": "disc.minecraft.end",
+		"sound_sub": "infinity:subtitles.disc.minecraft.end"
+	},
+	"ice_maze_theme_1": {
+		"sound_duration": 3006,
+		"sound_id": "disc.aquamirae.ice_maze_theme_1",
+		"sound_sub": "infinity:subtitles.disc.aquamirae.ice_maze_theme_1"
+	},
+	"challenger": {
+		"sound_duration": 3486,
+		"sound_id": "disc.ivory.challenger",
+		"sound_sub": "infinity:subtitles.disc.ivory.challenger"
+	},
+	"doomsurf_disc": {
+		"sound_duration": 3936,
+		"sound_id": "disc.unusual_prehistory.doomsurf_disc",
+		"sound_sub": "infinity:subtitles.disc.unusual_prehistory.doomsurf_disc"
+	},
+	"nerakyss": {
+		"sound_duration": 320,
+		"sound_id": "disc.block_factorys_bosses.nerakyss",
+		"sound_sub": "infinity:subtitles.disc.block_factorys_bosses.nerakyss"
+	},
+	"enderguardian_theme_1": {
+		"sound_duration": 2160,
+		"sound_id": "disc.cataclysm.enderguardian_theme_1",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.enderguardian_theme_1"
+	},
+	"enderguardian_theme_2": {
+		"sound_duration": 2700,
+		"sound_id": "disc.cataclysm.enderguardian_theme_2",
+		"sound_sub": "infinity:subtitles.disc.cataclysm.enderguardian_theme_2"
+	},
+	"megalania_disc": {
+		"sound_duration": 1402,
+		"sound_id": "disc.unusual_prehistory.megalania_disc",
+		"sound_sub": "infinity:subtitles.disc.unusual_prehistory.megalania_disc"
+	},
+	"music_disc_cartoon_cat": {
+		"sound_duration": 1313,
+		"sound_id": "disc.boh.music_disc_cartoon_cat",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_cartoon_cat"
+	},
+	"music_disc_boys": {
+		"sound_duration": 3295,
+		"sound_id": "disc.boh.music_disc_boys",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_boys"
+	},
+	"music_disc_lavender": {
+		"sound_duration": 2045,
+		"sound_id": "disc.boh.music_disc_lavender",
+		"sound_sub": "infinity:subtitles.disc.boh.music_disc_lavender"
+	},
+	"aerie": {
+		"sound_duration": 5935,
+		"sound_id": "disc.minecraft.aerie",
+		"sound_sub": "infinity:subtitles.disc.minecraft.aerie"
+	},
+	"paleoverdant": {
+		"sound_duration": 4950,
+		"sound_id": "disc.alexscaves.paleoverdant",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.paleoverdant"
+	},
+	"pristine_dawnrise": {
+		"sound_duration": 4942,
+		"sound_id": "disc.alexscaves.pristine_dawnrise",
+		"sound_sub": "infinity:subtitles.disc.alexscaves.pristine_dawnrise"
+	},
+	"assimilation": {
+		"sound_duration": 3354,
+		"sound_id": "disc.antarchy.assimilation",
+		"sound_sub": "infinity:subtitles.disc.antarchy.assimilation"
+	},
+	"rubedo": {
+		"sound_duration": 6240,
+		"sound_id": "disc.minecraft.rubedo",
+		"sound_sub": "infinity:subtitles.disc.minecraft.rubedo"
+	}
+}

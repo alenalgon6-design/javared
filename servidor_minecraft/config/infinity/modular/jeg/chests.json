@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "jeg:ammo_box"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:supply_drop_crate"
+		}
+	]
+}

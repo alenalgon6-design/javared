@@ -1,0 +1,36 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:eggs/atroxiia"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:eggs/cindervane"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:eggs/ignivorus"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:eggs/raevyx"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:eggs/stegonaut"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:eggs/varasuchus"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:eggs/volitans"
+		}
+	]
+}

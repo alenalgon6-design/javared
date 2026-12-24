@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_animatronic_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_animatronic_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_the_cat_head"
+		}
+	]
+}

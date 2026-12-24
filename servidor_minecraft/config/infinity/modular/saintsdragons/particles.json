@@ -1,0 +1,428 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_ice_burst"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_quake_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_katana_first_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_katana_glint"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_katana_lightning_strike"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_katana_second_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_katana_x_mark"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_better_fire_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_crash_circle"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_crash_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_crash_ground"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_crash_splatter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_dark_fire_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fire_body_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fire_body_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fire_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fire_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fireball_fire_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_ground_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_impact_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_more_spec_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_mouth_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_small_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_spec_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_nucleus_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_dust"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_jump_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_jump_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_jump_ground_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_jump_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_jump_spec"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_jump_strike"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:fire_breath_backblast"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:fire_breath_ember"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:fire_breath_flicker"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:fire_breath_outer_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:fire_breath_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:fire_breath_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:glowing_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_aftermath"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_air_aftermath"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_charge_sparkle"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_charged_ember_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_charged_emitter_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_charged_fire_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_charged_more_spec_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_charged_spec_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_charged_star_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_explosion_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_explosion_layer"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_explosion_spec"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_explosion_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fire_spec"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fireball_bright_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fireball_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fireball_ground_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fireball_orange_spec"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fireball_small_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_ground_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_three_ground_glitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_three_ground_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_three_ground_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_three_splatter_large"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_three_splatter_small"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_three_toon_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_two_impact_circle"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_two_impact_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_two_impact_ground"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_two_impact_small_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level_two_impact_toon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_lingering_better_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_lingering_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_lingering_spec"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_magma_pillar_toon_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_magma_pillars_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_nova_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_nova_sparkle"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_absorb"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_aura"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_circle"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_sharp"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_swirl"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_toon_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_poison_fume"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_storm_aura"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_storm_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_storm_fire_spec"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_storm_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_storm_zap"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:rainbow_flare"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:red_glow"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:second_impact_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:second_lightning_strike"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_breath_bubbles"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_breath_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_breath_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_breath"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_ground_burst"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_orb_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_orb_trail"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_skull"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_water_breath"
+		}
+	]
+}

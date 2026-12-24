@@ -1,0 +1,152 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:block.bear5poster.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.animatronic1.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.animatronic1.walk"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.animatronic2.walk"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.bear5.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.bear5.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.bear5.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.cakebear.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.cakebear.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.cakebear.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.cakebear.summon_children"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.cakebear.walk"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.fliptrap.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.fliptrap.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.fliptrap.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.hoaxes_endo.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.hoaxes_endo_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.phantom_bonnie.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.phantom_bonnie.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.phantom_bonnie.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.phantom_bonnie.teleport"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.purple_guy_animatronic.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.purple_guy_animatronic.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.purple_guy_animatronic.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.purpletrap.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.purpletrap.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.purpletrap.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.purpletrap.walk"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.salvage.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.salvage.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.salvage.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.salvage.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.sparky.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.sparky.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.sugar_the_cat.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.sugar_the_cat.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:entity.sugar_the_cat.idle"
+		}
+	]
+}

@@ -1,0 +1,211 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -16599809,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:aquatic_life"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -2246291,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:bait"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -10713089,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:beyond_the_grave_bond"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -13223894,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:bone_shield"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -8835971,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:decrepitude"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -13228190,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:discretion"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -4022785,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:diversion"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -14693540,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:earthly_garden"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1182470,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:feather_fall"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -2757129,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:frost_resistance"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6231318,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:frostbite"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -14445414,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:ghostly_shape"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -3397849,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:incurable"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -13224294,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:lightning_resistance"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -863450,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:mercy"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -16250345,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:prayer"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -6710785,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:preservation"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -103,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:purification"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:reach"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -1632,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:remanence"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -147611,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "tombstone:restoration"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -396072,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:true_sight"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -3682061,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "tombstone:unstable_intangibility"
+		}
+	]
+}

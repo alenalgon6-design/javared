@@ -1,0 +1,328 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -10998247,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "boh:black_hole_sun_effect"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -15791349,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:blessed"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -5169634,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:cognito_hazart"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:cover_your_ears"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:drowning"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:effect_chucky_grab"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:engaged"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -8371389,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:face_hugger_effect"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:from_out_of_this_earth"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:hide_and_seek"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:hystm_effect"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -12369085,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:into_the_fog"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "boh:jumpscare_angler"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "boh:jumpscare_baldi"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "boh:jumpscare_cartoon_cat"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "boh:jumpscare_suicide_mouse"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "boh:jumpscare_tailsdoll"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -9285832,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:lycanthropy"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -11448497,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:mad"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:npc_000influence"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -65536,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:parasites_song"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:perish_song"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:phatom_puppet_blindness"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -12369085,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:red_mist"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -1,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "boh:rolling_giant_effect"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:sadako_effect"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -5278257,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:safe_and_sound"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -9819092,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:shapes_gaze"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -65536,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:sight_of_the_predator"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:slender_influence_effect"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -10092544,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:spread_the_word"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -65536,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:the_whisle"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -8371389,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:timer_overlay"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -9895165,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:vampirism"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -4587520,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:witness"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -3407872,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "boh:witness_him"
+		}
+	]
+}

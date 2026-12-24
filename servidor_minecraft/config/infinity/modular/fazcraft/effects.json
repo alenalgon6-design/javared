@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "fazcraft:corrupted"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -9868951,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "fazcraft:disruption"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -10665984,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "fazcraft:hallucinating"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "fazcraft:stunned"
+		}
+	]
+}

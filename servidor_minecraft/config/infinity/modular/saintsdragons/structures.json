@@ -1,0 +1,48 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "saintsdragons:draconian_nucleus"
+			},
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_nucleus"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_box",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "saintsdragons:ignivorus_roost"
+			},
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_roost"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "saintsdragons:ivy_house"
+			},
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_house"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "saintsdragons:varasuchus_roost"
+			},
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_roost"
+		}
+	]
+}

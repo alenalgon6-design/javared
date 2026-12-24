@@ -1,0 +1,772 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "knightquest:apple_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:apple_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:apple_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:apple_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bad_patch_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_blue_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_blue_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_blue_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_blue_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_green_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_green_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_green_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_green_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bamboo_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bat_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bat_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bat_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bat_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blaze_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blaze_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blaze_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:blaze_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bow_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bow_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bow_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:bow_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:chainmail_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:chainmail_helmet2"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:chaotic_essence"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:cleaver"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:conquistador2_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:conquistador3_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:conquistador_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:conquistador_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:conquistador_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:conquistador_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:creeper_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:creeper_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:creeper_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:creeper_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:deepslate_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:deepslate_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:deepslate_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:deepslate_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:eldbomb_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:eldknight_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:enderman_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:enderman_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:enderman_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:enderman_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:evoker_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:evoker_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:evoker_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:evoker_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:fallen_knight_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:forze_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:forze_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:forze_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:forze_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:ghosty_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:gremlin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:hollow_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:hollow_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:hollow_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:hollow_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:horn_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:horn_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:horn_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:horn_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:husk_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:husk_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:husk_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:husk_helmet2"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:husk_helmet3"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:husk_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:khopesh_claymore"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:kukri_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:lizzy_scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:lizzy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:music_disc_the_architect_of_chaos"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:nail_glaive"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:nether_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:nether_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:nether_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:nether_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:netherman_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:paladin_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:path_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:path_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:path_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:path_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:phantom_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:phantom_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:phantom_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:phantom_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:pirate2_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:pirate3_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:pirate_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:pirate_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:pirate_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:pirate_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:polar_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:polar_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:polar_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:polar_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:radiant_essence"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:ratman_eye"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:ratman_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:samhain_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:sea_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:sea_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:sea_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:sea_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shield_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shield_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shield_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shield_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shinobi_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shinobi_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shinobi_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:shinobi_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silver_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silver_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silver_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silver_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silverfish_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silverfish_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silverfish_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:silverfish_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skeleton_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skeleton_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skeleton_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skeleton_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skulk2_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skulk3_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skulk4_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skulk_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skulk_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skulk_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:skulk_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:spider_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:spider_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:spider_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:spider_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:squire_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:squire_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:squire_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:squire_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:steel_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:steel_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:strawhat_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:strawhat_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:strawhat_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:strawhat_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:swampman_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:tengu_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:tunic_blue_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:tunic_green_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:tunic_red_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:tunic_sea_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:tunic_yellow_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:uchigatana_katana"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:veteran_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:veteran_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:veteran_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:veteran_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:warlord_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:warlord_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:warlord_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:warlord_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:water_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:water_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:witch_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:witch_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:witch_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:witch_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:wither_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:wither_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:wither_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:wither_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:zombie_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:zombie_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:zombie_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:zombie_helmet2"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightquest:zombie_leggings"
+		}
+	]
+}

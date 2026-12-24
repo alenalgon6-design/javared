@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cluttered:card_index"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:cardboard_box_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_cabinet_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:kitchen_set_brown_counter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:retro_fridge_black"
+		},
+		{
+			"weight": 1.0,
+			"key": "cluttered:safe_novakid"
+		}
+	]
+}

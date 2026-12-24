@@ -1,0 +1,960 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.egg_break"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.egg_crack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.egg_hatch"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.alligator.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.anglerfish.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.anglerfish.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.anglerfish.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.anglerfish.swim"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ant.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ant.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ant.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ant.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bass.flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.sleep"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.sniff"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bear.spit"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.ambient_bluejay"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.ambient_canary"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.ambient_cardinal"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.ambient_finch"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.ambient_robin"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.ambient_sparrow"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.fly"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.bird.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.black_bear.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.black_bear.attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.black_bear.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.black_bear.eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.black_bear.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.black_bear.sleep"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.black_bear.sniff"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.blobfish.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.blobfish.flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.blobfish.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.blobfish.swim"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.boar.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.boar.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.boar.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.boar.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.boar.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.boar.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.butterfly.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.butterfly.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.capybara.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.capybara.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.capybara.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.capybara.sleep"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.catfish.flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.clam.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.clam.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.clam.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.clam.launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.crab.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.crab.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.crab.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.crab.pincer"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.crab.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.deer.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.deer.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.deer.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.deer.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.deer.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.deer.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.dragonfly.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.dragonfly.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.dragonfly.loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.duck.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.duck.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.duck.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.duck.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.duck.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.duck.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.duck.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.elephant.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.elephant.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.elephant.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.elephant.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.elephant.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.elephant.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.firefly.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.firefly.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.firefly.hide"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.firefly.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.giant_isopod.roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.giraffe.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.giraffe.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.giraffe.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.giraffe.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.giraffe.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.giraffe.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.great_white_shark.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.great_white_shark.attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.great_white_shark.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.great_white_shark.flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.great_white_shark.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.great_white_shark.swim"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.great_white_shark.swim_fast"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hedgehog.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hedgehog.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hedgehog.hide"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hedgehog.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hedgehog.unhide"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hippo.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hippo.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.hippo.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.jellyfish.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.jellyfish.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.jellyfish.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.jellyfish.swim"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.komodo_dragon.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.komodo_dragon.attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.komodo_dragon.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.komodo_dragon.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.komodo_dragon.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lion.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lion.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lion.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lion.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lion.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lion.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lion.roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lizard.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lizard.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.lizard.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mammoth.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mammoth.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mammoth.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mammoth.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mammoth.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mammoth.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mole.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mole.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mole.dig_down"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mole.dig_up"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mole.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mole.peek"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.mole.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.bury"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.egg_break"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.egg_crack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.egg_hatch"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ostrich.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.piranha.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.piranha.flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.piranha.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.piranha.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rat.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rat.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rat.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rat.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rat.swim"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ray.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ray.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ray.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.ray.swim"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rhino.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rhino.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rhino.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rhino.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rhino.scrape"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rubber_ducky.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rubber_ducky.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.rubber_ducky.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.scorpion.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.scorpion.attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.scorpion.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.scorpion.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.scorpion.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snail.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snail.back"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snail.crush"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snail.forward"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snail.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snake.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snake.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snake.hiss"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snake.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.snake.rattle"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tiger.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tiger.attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tiger.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tiger.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tiger.prey"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tiger.sleep"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tiger.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.ambient_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.death_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.egg_break"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.egg_crack"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.egg_hatch"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.hide"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.hurt_baby"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.tortoise.thud"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.turkey.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.turkey.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.turkey.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.turkey.peck"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.turkey.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.vulture.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.vulture.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.vulture.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.whale.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.whale.blowhole"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.whale.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.whale.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.zebra.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.zebra.angry"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.zebra.breathe"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.zebra.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.zebra.eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.zebra.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:entity.zebra.jump"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:item.knapsack.pickup"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:item.knapsack.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:item.whistle"
+		}
+	]
+}

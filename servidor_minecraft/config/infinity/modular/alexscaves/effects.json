@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 2209279,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:bubbled"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 5312014,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:darkness_incarnate"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 10610,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:deepsight"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 7853582,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:irradiated"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 5461356,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:magnetizing"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 12201518,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:rage"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 16776133,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:stunned"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 16753899,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "alexscaves:sugar_rush"
+		}
+	]
+}

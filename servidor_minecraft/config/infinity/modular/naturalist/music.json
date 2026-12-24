@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "naturalist:music_disc.death_by_hogs"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:music_disc.wild_ones"
+		}
+	]
+}

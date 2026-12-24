@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -963,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "worldofbosses:electric_shock"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -394947,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "worldofbosses:electric_shock_2"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -8257022,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "worldofbosses:haemophilia"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6750208,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "worldofbosses:hemorrhage"
+		}
+	]
+}

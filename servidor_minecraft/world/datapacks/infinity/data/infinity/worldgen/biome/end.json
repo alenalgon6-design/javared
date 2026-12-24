@@ -1,0 +1,6335 @@
+{
+	"features": [
+		[
+		],
+		[
+		],
+		[
+		],
+		[
+		],
+		[
+		],
+		[
+		],
+		[
+			"minecraft:ore_coal_upper",
+			"minecraft:ore_coal_lower",
+			"minecraft:ore_iron_upper",
+			"minecraft:ore_iron_middle",
+			"minecraft:ore_iron_small",
+			"minecraft:ore_gold",
+			"minecraft:ore_gold_lower",
+			"minecraft:ore_diamond",
+			"minecraft:ore_diamond_large",
+			"minecraft:ore_diamond_buried"
+		],
+		[
+		],
+		[
+			"minecraft:spring_water",
+			"minecraft:spring_lava"
+		],
+		[
+			"minecraft:patch_tall_grass",
+			"minecraft:patch_grass_savanna"
+		],
+		[
+		]
+	],
+	"effects": {
+		"sky_color": 12171705,
+		"grass_color": 7832178,
+		"water_fog_color": 5597568,
+		"foliage_color": 8883574,
+		"fog_color": 8484720,
+		"water_color": 7768221
+	},
+	"has_precipitation": true,
+	"carvers": {
+	},
+	"temperature": 0.8,
+	"downfall": 0.4,
+	"spawn_costs": {
+	},
+	"spawners": {
+		"water_creature": [
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:great_white_shark",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:whale",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:aegirocassis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:coelacanthus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:dunkleosteus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:mosasaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:onchopristis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:stethacanthus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:tartuosteus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:octopus_bomb",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:corpse_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:glutton_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:otter",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:ammon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:dunk",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:palaeophis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:stethacanthus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:cachalot_whale",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:frilled_shark",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:giant_squid",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:hammerhead_shark",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:mantis_shrimp",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:mimic_octopus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:orca",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:sea_bear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:dolphin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:squid",
+				"maxCount": 1
+			}
+		],
+		"underground_water_creature": [
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:hullbreaker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:glow_squid",
+				"maxCount": 1
+			}
+		],
+		"ambient": [
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:butterfly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:dragonfly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:firefly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:delitzschala",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:zhangsolva",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:gammaroach",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:gloomoth",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:notor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:golden_moth",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:scuttler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cockroach",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:rat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:deer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:deer_mimic",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:fresno_nightcrawler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:jackalope",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:butterfly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:reverie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:dragonfly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:jumping_spider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:ladybug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:leaf_insect",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:roly_poly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:snail",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:stag_beetle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:stick_bug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:weevil",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:cockroach",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:cosmic_cod",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:flutter",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:fly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:jerboa",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:rain_frog",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:underminer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:lizzy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:bat",
+				"maxCount": 1
+			}
+		],
+		"axolotls": [
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:axolotl",
+				"maxCount": 1
+			}
+		],
+		"creature": [
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:modern_remnant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:netherite_ministrosity",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:the_baby_leviathan",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:alligator",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:ant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:bear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:bird",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:black_bear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:boar",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:capybara",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:caterpillar",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:crab",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:deer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:desert_scorpion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:duck",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:elephant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:giraffe",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:hedgehog",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:hippo",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:jungle_scorpion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:komodo_dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:lion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:lizard",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:lizard_tail",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:mammoth",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:mole",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:ostrich",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:rat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:rhino",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:snail",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:snake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:tiger",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:tortoise",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:turkey",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:vulture",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:zebra",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:brachiosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:carnotaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:desmatosuchus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:diplocaulus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:dromaeosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:grug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:hibbertopterus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:kaprosuchus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:kentrosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:kimmeridgebrachypteraeschnidium",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:kimmeridgebrachypteraeschnidium_nymph",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:leptictidium",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:living_ooze",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:lystrosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:majungasaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:megalania",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:metriorhynchus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:pachycephalosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:praepusa",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:psilopterus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:pterodactylus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:talpanas",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:telecrex",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:ulughbegsaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:unicorn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:hoaxes_balloon_entity",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:kawauso",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:komainu",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:tanuki",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:twotailed",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:shellback",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "goblintraders:goblin_trader",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "goblintraders:vein_goblin_trader",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "jeg:boo",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:balloon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:office_chair",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "tombstone:grave_guardian",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "tombstone:spectral_wolf",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:amphithere",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:cockatrice",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:cyclops",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:deathworm",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:fire_dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:gorgon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:hippocampus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:hippogryph",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:hydra",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:ice_dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:lightning_dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:myrmex_queen",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:myrmex_royal",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:myrmex_sentinel",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:myrmex_soldier",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:myrmex_swarmer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:myrmex_worker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:pixie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:sea_serpent",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:siren",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:stone_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:stymphalian_bird",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:apple_cow",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:bed_bug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:brown_ant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:caterpillar",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:dorrie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:easter_bunny",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:elka",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:enchanted_golden_apple_cow",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:flying_squirrel",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:glimmer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:golden_apple_cow",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:ouranwood_deer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:prince",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:princess",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:rainbow_ant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:red_ant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:rolly_polly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:stink_bug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:termite",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:baby_spider_controlled",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:thornshell_crab",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:flower_fairy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:ferret",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:red_panda",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:shima_enaga",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:antarctopelta",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:anuro",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:austroraptor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_barina",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_brachi",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_giganto",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_mammoth",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_megalania",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_megatherium",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_paracer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_rex",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_smilodon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:barinasuchus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:beelz",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:brachi",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:brachi_teen",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:coty",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:eryon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:gigantopithicus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:hwachavenator",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:iceberg_mammoth",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:iceberg_smilodon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:kentrosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:majunga",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:mammoth",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:megalania",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:megatherium",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:pachy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:paraceratherium",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:rex",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:smilodon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:talpanas",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:trike",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:ulughbegsaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:veloci",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "infinity:ant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:alligator_snapping_turtle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:anaconda",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:anteater",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:bald_eagle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:banana_slug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:bison",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:blue_jay",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:bunfungus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:caiman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:capuchin_monkey",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:cosmaw",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:crocodile",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:crow",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:elephant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:emu",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:endergrade",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:enderiophage",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:froststalker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:gazelle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:gelada_monkey",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:gorilla",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:grizzly_bear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:hummingbird",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:kangaroo",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:komodo_dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:laviathan",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:leafcutter_ant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:maned_wolf",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:moose",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:mudskipper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:mungus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:platypus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:potoo",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:raccoon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:rattlesnake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:rhinoceros",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:roadrunner",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:seagull",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:seal",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:shoebill",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:skreecher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:skunk",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:snow_leopard",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:spectre",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:sugar_glider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:sunbird",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:tarantula_hawk",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:tasmanian_devil",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:tiger",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:toucan",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:tusklin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:warped_toad",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:dune_sentinel",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:skeloraptor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:allay",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:bee",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:camel",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:cat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:chicken",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:cow",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:donkey",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:fox",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:frog",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:goat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:llama",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:mooshroom",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:mule",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:ocelot",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:panda",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:parrot",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:pig",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:polar_bear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:rabbit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:sheep",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:skeleton_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:sniffer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:strider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:tadpole",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:trader_llama",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:turtle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:wandering_trader",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:wolf",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:zombie_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:atroxiia",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:cindervane",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:ignivorus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:mossback",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:raevyx",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:stegonaut",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:varasuchus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:volitans",
+				"maxCount": 1
+			}
+		],
+		"water_ambient": [
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:anglerfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:bass",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:blobfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:catfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:clam",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:giant_isopod",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:jellyfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:piranha",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:ray",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "naturalist:starfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:jawless_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusual_prehistory:lobe_finned_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:lanternfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:radgill",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:sweetish_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:trilocaris",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:abyssal_scyphoid",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:spinefish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:cheep",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:dumbo_octopus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:koi_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "crittersandcompanions:sea_bunny",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_dunk",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:baby_palaophis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:beelz_tadpole",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:scau",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:blobfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:catfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:comb_jelly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:devils_hole_pupfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:flying_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:lobster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:stradpole",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:terrapin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:triops",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:cod",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:pufferfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:salmon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:tropical_fish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:moop",
+				"maxCount": 1
+			}
+		],
+		"monster": [
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:amethyst_crab",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:ancient_remnant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:aptrgangr",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:cindaria",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:clawdian",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:coral_golem",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:coralssus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:deepling",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:deepling_angler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:deepling_brute",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:deepling_priest",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:deepling_warlock",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:draugr",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:drowned_host",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:elite_draugr",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:ender_golem",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:ender_guardian",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:endermaptera",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:hippocamtus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:ignis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:ignited_berserker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:ignited_revenant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:kobolediator",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:koboleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:lionfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:maledictus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:netherite_monstrosity",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:royal_draugr",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:scylla",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:symbiocto",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:the_harbinger",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:the_leviathan",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:the_prowler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:the_watcher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:urchinkin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "cataclysm:wadjet",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:bear_5",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:bear_5_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:cakebear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:cakebear_child",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:cakebear_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:fliptrap",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:fliptrap_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:hoaxes_endo",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:hoaxes_endo_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:phantom_bonnie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:phantom_bonnie_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:purple_guy_animatronic",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:purple_guy_animatronic_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:purpletrap",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:purpletrap_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:salvage",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:salvage_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:sparky",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:sparky_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:sugar_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft_hoaxes:sugar_the_cat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:akaname",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:enenra",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:jorogumo",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:kitsune",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:oni",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "samurai_dynasty:onibi",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "mca:female_zombie_villager",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "mca:grim_reaper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "mca:male_zombie_villager",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:boundroid",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:boundroid_winch",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:brainiac",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:caniac",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:caramel_cube",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:corrodent",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:deep_one",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:deep_one_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:deep_one_mage",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:ferrouslime",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:forsaken",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:gingerbread_man",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:gum_worm",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:gumbeeper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:licowitch",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:luxtructosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:magnetron",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:mine_guardian",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:nucleeper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:teletor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:underzealot",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:vesper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexscaves:watcher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:anglerfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:captain_cornelia",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:eel",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:maw",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:maze_mother",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "aquamirae:tortured_soul",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "jeg:ghoul",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "jeg:phantom_gunner",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "jeg:terror_phantom",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:baker_chica_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:baker_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:balloon_boy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:bb_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:black_heart_bonnie_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:black_heart_bonnie_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:black_ice_frostbear_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:black_ice_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:bonnie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:bonnie_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cake_cake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:candy_cadet_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:chica",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:chica_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:chocolate_bonnie_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:chocolate_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cinematic_bonnie_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cinematic_chica_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cinematic_foxy_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cinematic_freddy_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cupcake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:cupshroom",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:easter_bonnie_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:easter_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:el_chip_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:ella_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:enchanted_foxy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:enchanted_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:endo_02",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:endo_02_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:endo_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:endoplush",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:endoplush_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:endoskeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:excavator_freddy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:excavator_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:fallen_endo_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:fallen_endo_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:fazerang",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:firework_freddy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:firework_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:flamethrower_endo_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:flamethrower_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:foxy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:foxy_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:freddy_fazbear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:freddy_frostbear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:freddy_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:frostbear_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:frostbite_balloon_boy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:frostbite_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:fungal_chica_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:fungal_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:golden_cupcake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:golden_freddy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:golden_freddy_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:impulse_balloon_boy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:impulse_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:jj",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:jj_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:mangle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:mangle_piece",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:mangle_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:mangle_statue_alt",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:melted_chocolate_bonnie_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:melted_chocolate_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:pizzeria_chair",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:remnant_deposit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:rwqfsfasxc",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:rwqfsfasxc_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:santa_freddy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:santa_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:shamrock_freddy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:shamrock_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:shreddy_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:sparky_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:stuffed_suit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:swamp_balloon_boy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:swamp_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:teddy_toy_freddy_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:teddy_toy_freddy_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:tinkerer_bonnie_skin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:tinkerer_skin_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_bonnie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_bonnie_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_chica",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_chica_hostile",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_chica_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_cupcake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_freddy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:toy_freddy_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:withered_bonnie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:withered_bonnie_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:withered_freddy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "fazcraft:withered_freddy_statue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:aesegull",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:ancient_wizard",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:assasin_clone",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:blood_crack",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:blood_crater",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:cactus_trap",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:crimson_vampire",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:dark_mask",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:dark_sphere",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:electric_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:electric_plate",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:elite_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:ender_ordnance",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:eye_shooter",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:eye_shooter_summon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:eyebomb",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:eyebomb_2",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:fire_pillar",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:flaming_berserker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:frost_crystal",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:frost_crystal_big",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:frost_magma",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:froverlord",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:ground_shock",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:guardian_spike",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:hand_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:headless_horseman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:heart_bomb",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:icicle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:iciclere",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:knight_garent",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:light_sphere",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:lightning_hand",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:magmapan",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:man_of_water",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:merciless_assassin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:mono_eyed_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:prismarine_watcher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:sand_giant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:sand_storm",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:screen_shake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:skeleton_demon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:skeleton_summoning",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:stone_egg",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:stone_guard",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:stone_minion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:sword_fang",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:sword_mark",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:sword_summon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:the_eye_of_flesh",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:volcanium",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:vulcan",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:vulcan_meteor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:watcher_break_effect",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:water_bomb",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:water_bomb_2",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:water_pillar",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "worldofbosses:wave",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:angler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ao_oni",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:baldi",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ben_drowned",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:big_daddy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:bloodwave",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:boiled_one",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:bon_the_rabbit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:bruce",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:cartoon_cat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:cartoon_hand",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:celebi",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:chestburster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:chucky",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:chucky_grab",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:crow_mauler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:crow_projectile",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:death_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:demogorgon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:demon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:entity_well",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:exe_monitor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:eyeless_jack",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:facehugger",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:famine_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:figure",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:flatwoods_monster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:flowers",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:foreboding_hand",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:freddy_krueger",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:fuwatti",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:gaster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ghost",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ghost_bon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ghostface",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ghostface_decoy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:goji",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:gold_ballon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:gold_lost",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:gold_no_more",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:grafton_monster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:granny",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:gray_alien",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:grunt",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:herobrine",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:hoodie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:hypno",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ink_demon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:isaac_foster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:james_sunderland",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:jane_the_killer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:jason_mask",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:jason_voorhees",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:jeff_the_killer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:kirie_himuro",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:krampus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:krasue",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:laughing_jack",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:leatherface",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:lifeform",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:light_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:little_sister",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:martian_drone",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:masky",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:michael_davies",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:michael_myers",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:mothling",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:mothman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:mx",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:neco_arc",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:nemesis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:nothing_there",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:npc_000",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:patrick_bateman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:pestilence_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:phantom_bb",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:phantom_chica",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:phantom_foxy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:phantom_freddy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:phantom_mangle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:phantom_puppet",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:predator",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:predator_sight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:pumpkin_player",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:pyramid_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:raatma",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:rabbid",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:rake",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:rat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:ratazana",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:red",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:rexy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:rolling_giant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:russian_sleep_experiment",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:sadako",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:saucer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:scissorman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:seed_eater",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:siren_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:slender_man",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:smile_dog",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:sonic_boom",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:sonic_exe",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:sotiris",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:souichi",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:specimen_9_boss",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:springtrap",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:squidward",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:squidward_doomed",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:stiltwalker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:subject_3",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:suicide_mouse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:swamp_monster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:tails",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:tails_doll",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:taken_hands",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:taken_pillar",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:tamed_rat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:taperecorderbaldi",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:the_thing_dog",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:the_thing_villager",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:torment_pyramid",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:trimming",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unicorn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_1",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_10",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_11",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_12",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_13",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_14",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_15",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_2",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_3",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_4",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_5",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_6",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_7",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_8",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:unown_9",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:vampire",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:vampire_bat",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:vita_mimic",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:war_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:wendigo",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:werewolf",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:werewolf_dummy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:whiteface",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:whiteface_friendly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:willowisp",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boh:xenomorph",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boss_companions:dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boss_companions:guardians_hatchling",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boss_companions:mini_spud",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boss_companions:warling",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boss_companions:witherite",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "boss_companions:witheriteshead",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:dread_beast",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:dread_ghoul",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:dread_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:dread_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:dread_lich",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:dread_scuttler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:dread_thrall",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:ghost",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "iceandfire:troll",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:alpha_mantis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:basilisk",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:bomber",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:brutalfly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:crawling_blight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:emperor_scorpion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:flytrap",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:hercules_beetle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:jerry",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:king",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:kraken",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:lucid",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:manticore",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:mantis",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:missile_squid",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:molevore",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:moleworm",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:nightmare",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:queen",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:scorpion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:skulking_fright",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:spit_bug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:springbug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:stratoshark",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:toreterror",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:vortex",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:wasp",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "antarchy:worm",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:baby_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:baby_skeleton_minion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:baby_spider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:barrel_zombie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:bloody_gadfly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:bone_imp",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:bone_imp_minion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:bonescaller",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:bonescaller_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:controlled_baby_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:controlled_spiritual_assistant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:corpse_fly",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:dark_vortex",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:decaying_zombie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:decaying_zombie_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:decrepit_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:diamond_termite",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:dire_hound_leader",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:door_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:door_knight_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:dread_hound",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:dread_hound_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:fallen_chaos_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:felsteed",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:firelight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:firelight_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:infernal_spirit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:krampus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:krampus_henchman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:lifestealer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:lifestealer_true_form",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:lord_pumpkinhead",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:lord_pumpkinhead_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:lord_pumpkinhead_withouta_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:lord_the_headless",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:lords_felsteed",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:maggot",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:missionary_raider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:missioner",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:mother_spider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:mr_pumpkin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:mr_pumpkin_controlled",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:mrs_pumpkin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:nightmare_stalker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:phantom_bomb_entity",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:phantom_creeper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:phantom_creeper_copy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:pumpkin_bomb",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:pumpkin_bruiser",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:pumpkin_dunce",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:pumpkin_spirit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:pumpkinhead",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:restless_spirit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:riding_felsteed",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:riding_lords_felsteed",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:scarlet_persecutor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:seared_spirit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:seared_spirit_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:senor_pumpkin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:siamese_skeletons",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:siamese_skeletonsleft",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:siamese_skeletonsright",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:sir_pumpkinhead",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:sir_pumpkinhead_without_horse",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:sir_the_headless",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:skeleton_demoman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:skeleton_thrasher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:skeleton_thrasher_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:spirit_guide",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:spirit_guide_assistant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:spiritof_chaos",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:supreme_bonescaller",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:supreme_bonescaller_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:supreme_bonescaller_stage_2",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:swarmer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:zombie_bruiser",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:zombie_clown",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:zombie_clown_not_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:zombie_fisherman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "born_in_chaos_v1:zombie_lumberjack",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:ammit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:bloody_cultist",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:bloodymancer_cultist",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:chained",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:counselor_skull",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:ernos",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:failure",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:fractured_vex",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:ghoul",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:gigant_scorpion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:hermit_witch",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:high_priest",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:horuso",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:infernus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:kamath",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:lady_blaze",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:mimy_chest",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:mummy",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:palehand",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:palehand_minion",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:prisoner_skull",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:pyro_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:remanent",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:royal_skull",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:sandstone_golem",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:skull",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:skull_deserter",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:skull_mimic",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:sunleia",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:the_aberrator",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:the_grave_watcher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:torture",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:weakness",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "dungeons_and_combat:weakness_despawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "meetyourfight:bellringer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "meetyourfight:dame_fortuna",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "meetyourfight:rosalyne",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "meetyourfight:rose_spirit",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "meetyourfight:swampjaw",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:encrusted",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "unusualprehistory:sludge",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:cinematic_kraken",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:crossbow_pirate",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:dragon_guard_sword",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:flaming_skeleton_guard_fireball",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:flaming_skeleton_guard_sword",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:ghost_tentacle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:infernal_dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:kraken",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:kraken_tentacle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:pile_of_bones",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:pirate_captain",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:pirate_rook",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:sandworm",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:soul_knight_wither_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:soul_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:underworld_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "block_factorys_bosses:yeti",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "infinity:bishop",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "infinity:chaos_creeper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "infinity:chaos_pawn",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "infinity:chaos_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "infinity:chaos_slime",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:bone_serpent",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:bone_serpent_part",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:centipede_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:crimson_mosquito",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:dropbear",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:farseer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:guster",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:mimicube",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:murmur",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:murmur_head",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:rocky_roller",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:skelewag",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:soul_vulture",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:straddler",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:void_worm",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:void_worm_part",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "alexsmobs:warped_mosco",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:ambusher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:ancient_guardian",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:annihilation_pursuer",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:beheaded_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:bomber",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:chorusling",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:cloud_golem",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:endersent",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:flame_drifter",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:flameborn_guard",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:flameborn_warrior",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:fractured",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:fractured_apostle",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:frostbitten_golem",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:guard",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:haunted_guard",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:haunted_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:hovering_hurricane",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:knights_armor",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:lava_eater",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:mossy_golem",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:overgrown_colossus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:posessed_paladin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:resurrected_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:shulker_mimic",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:skeletosaurus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:spiky_bug",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:stratling",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:the_obliterator",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:wandering_eye",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:warped_fungussus",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "legendary_monsters:withered_abomination",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:bad_patch",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:eldbomb",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:eldknight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:fallen_knight",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:ghastling",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:ghosty",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:gremlin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:netherman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:netherman_clone",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:ratman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:samhain",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "knightquest:swampman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:blaze",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:cave_spider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:creeper",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:drowned",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:elder_guardian",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:ender_dragon",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:enderman",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:endermite",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:evoker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:ghast",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:giant",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:guardian",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:hoglin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:husk",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:illusioner",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:magma_cube",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:phantom",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:piglin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:piglin_brute",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:pillager",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:ravager",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:shulker",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:silverfish",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:slime",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:spider",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:stray",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:vex",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:vindicator",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:warden",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:witch",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:wither",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:wither_skeleton",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:zoglin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:zombie",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:zombie_villager",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "minecraft:zombified_piglin",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:latcher",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:nulljaw",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:whettled",
+				"maxCount": 1
+			},
+			{
+				"weight": 1,
+				"minCount": 1,
+				"type": "saintsdragons:winged",
+				"maxCount": 1
+			}
+		]
+	}
+}

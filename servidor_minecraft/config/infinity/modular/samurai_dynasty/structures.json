@@ -1,0 +1,60 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+					"creature": {
+						"bounding_box": "piece",
+						"spawns": [
+							{
+								"weight": 1,
+								"minCount": 1,
+								"type": "samurai_dynasty:komainu",
+								"maxCount": 4
+							},
+							{
+								"weight": 1,
+								"minCount": 1,
+								"type": "samurai_dynasty:kitsune",
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"step": "surface_structures",
+				"id": "samurai_dynasty:shrine"
+			},
+			"weight": 1.0,
+			"key": "samurai_dynasty:shrine"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+					"creature": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"weight": 1,
+								"minCount": 1,
+								"type": "samurai_dynasty:tanuki",
+								"maxCount": 4
+							},
+							{
+								"weight": 1,
+								"minCount": 1,
+								"type": "samurai_dynasty:kawauso",
+								"maxCount": 4
+							}
+						]
+					}
+				},
+				"step": "surface_structures",
+				"id": "samurai_dynasty:torii"
+			},
+			"weight": 1.0,
+			"key": "samurai_dynasty:torii"
+		}
+	]
+}

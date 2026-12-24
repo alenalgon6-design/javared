@@ -1,0 +1,39 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Color": -13189325
+			},
+			"weight": 1.0,
+			"key": "boh:baseplate"
+		},
+		{
+			"data": {
+				"Color": -8716288
+			},
+			"weight": 1.0,
+			"key": "boh:boiler_room_biome"
+		},
+		{
+			"data": {
+				"Color": -16777216
+			},
+			"weight": 1.0,
+			"key": "boh:gaster_biome"
+		},
+		{
+			"data": {
+				"Color": -15629023
+			},
+			"weight": 1.0,
+			"key": "boh:level_0_biome"
+		},
+		{
+			"data": {
+				"Color": -14006491
+			},
+			"weight": 1.0,
+			"key": "boh:shrouded_cliffs"
+		}
+	]
+}

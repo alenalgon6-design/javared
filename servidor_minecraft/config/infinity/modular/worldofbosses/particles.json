@@ -1,0 +1,84 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:blood_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:blood_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:blood_laser"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:darkdust"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:electric_shock_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:electric_shock_spread"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:electric_shock_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:electric_spread"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:ender_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:hemorrhage_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:icedust"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:new_blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:prismarine_effect"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:purple_boom"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:sand_dust"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:skull"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:snow_flake"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:volcanium_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:water_piece"
+		}
+	]
+}

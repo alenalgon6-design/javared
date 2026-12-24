@@ -1,0 +1,584 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "jeg:block.hit.metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:block.hit.squishy"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:block.hit.stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:block.hit.wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:block.recycler_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:block.recycler_shredding"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.bullet.close"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.bullet.hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.ghoul.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.ghoul.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.ghoul.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.molotov.explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.phantom.boost"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.phantom.dive"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.phantom.fly"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.smoke_grenade.explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.stun_grenade.explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity.stun_grenade.ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:event.phantom.distant"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:event.raid.terror_horn"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.ejector_pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.ejector_release"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.reload_ejector"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.reload_magazine_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.reload_magazine_out"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.assault_rifle.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.beep"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.blossom_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.blossom_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.blossom_rifle.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.bolt_action_rifle.bolt_pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.bolt_action_rifle.bolt_release"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.bolt_action_rifle.bullet_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.bolt_action_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.bolt_action_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.bolt_action_rifle.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.burst_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.burst_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.burst_rifle.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.chainsaw.bad_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.chainsaw.pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.chainsaw.saw"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_pistol.ejector_pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_pistol.ejector_release"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_pistol.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_pistol.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_pistol.reload_mag_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_pistol.reload_mag_out"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_pistol.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.ejector_pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.ejector_release"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.reload_ejector"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.reload_magazine_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.reload_magazine_out"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.combat_rifle.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.compound_bow.charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.compound_bow.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.compound_bow.place_arrow"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.compound_bow.pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.custom_smg.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.custom_smg.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.custom_smg.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.doot"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.double_barrel_shotgun.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.double_barrel_shotgun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.dummy_tommy.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.finger_gun"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.flare_gun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.flashlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.flashlight_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.goose"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.grenade.pin"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.grenade_launcher.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.gun_generic.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.gun_rustle"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.gun_screw"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.hollenfire_mk2.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.hollenfire_mk2.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.holy_shotgun.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.holy_shotgun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.holy_shotgun.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.hypersonic_cannon.charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.clip_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.ejector"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.ejector_pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.ejector_release"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.ping"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.infantry_rifle.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.kill_effect.air_horn"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.kill_effect.birthday_party"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.light_machine_gun.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.light_machine_gun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.light_machine_gun.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.loot_drop.item.ammo_pouch"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.loot_drop.item.badge_pack"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pistol.cock"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pistol.reload"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pump_shotgun.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pump_shotgun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pump_shotgun.pump"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pump_shotgun.pump_pull"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pump_shotgun.pump_release"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pump_shotgun.shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.pump_shotgun.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.repeating_shotgun.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.repeating_shotgun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.revolver.chamber_spin"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.revolver.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.revolver.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.revolver.reload_bullet_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.revolver.reload_bullets_out"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.revolver.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.rocket_launcher.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.rocket_launcher.lid_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.rocket_launcher.lid_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.rocket_launcher.rocket_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.semi_auto_pistol.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.semi_auto_pistol.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.semi_auto_pistol.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.semi_auto_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.semi_auto_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.semi_auto_rifle.silenced_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.service_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.service_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.service_rifle.reload_magazine_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.service_rifle.reload_magazine_out"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.soulhunter_mk2.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.soulhunter_mk2.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.subsonic_rifle.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.subsonic_rifle.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.supersonic_shotgun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.typhoonee.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.typhoonee.prefire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.water_drop"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.waterpipe_shotgun.enchanted_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:item.waterpipe_shotgun.fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ui.medal.generic"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ui.medal.headshot"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ui.weapon.attach"
+		}
+	]
+}

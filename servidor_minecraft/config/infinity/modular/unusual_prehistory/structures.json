@@ -1,0 +1,15 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "unusual_prehistory:tar_pit"
+			},
+			"weight": 1.0,
+			"key": "unusual_prehistory:tar_pit"
+		}
+	]
+}

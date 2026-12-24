@@ -1,0 +1,288 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_plush_suit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:bear_5_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_child_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cakebear_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:delusion_remnant"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_plush_suit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:fliptrap_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:hoaxes_advancement_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:hoaxes_balloon_entity_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:hoaxes_endo_plush_suit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:hoaxes_endo_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:light_blue_curtains"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_plush_suit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_attraction_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_attraction_tiles_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_attraction_tiles_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_attraction_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_attraction_wall_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_attraction_wall_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_attraction_wall_tiled"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_animatronic_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_animatronic_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_animatronic_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_animatronic_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_guy_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purpletrap_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:salvage_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparky_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_plush_suit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_the_cat_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_the_cat_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:thin_light_blue_curtains"
+		}
+	]
+}

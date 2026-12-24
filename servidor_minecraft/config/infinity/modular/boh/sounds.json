@@ -1,0 +1,1608 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "boh:agwob_equip"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:agwob_shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analog_tv_bart"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analog_tv_on_sound"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:angler_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:angler_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ao_oni_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baldi_aggro"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baldi_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baldi_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baldi_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baldi_ruler"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baseplate_jump"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bateman_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bateman_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bateman_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ben_burning"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ben_laughing"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ben_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bendy_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bendy_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bendy_scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bendy_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_melee"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_threaten"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bloodwave"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:boiled_one_speak"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:boiled_one_trumpet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bon_activation"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bon_footstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bon_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bon_jumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bon_whistle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:camera_obscura"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:cartoon_cat_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:cartoon_cat_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:cartooncat_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:cartooncat_jumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:caveman_cutout"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:celebi_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:celebi_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:celebi_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:celebi_song"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chainsaw_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chainsaw_rev_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chainsaw_rev_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chainsaw_rev_3"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chainsaw_rev_4"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chainsaw_stall"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chase_mx"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chase_nothing_there"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chestburster_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chucky_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chucky_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chucky_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chucky_grab"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chucky_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chucky_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_666"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_bonzi"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_complete"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_idiot"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_load"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_loadfail"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_mail"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_monika"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crow_bomb"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crow_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crow_mauler_alarm"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crow_mauler_sound"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:damage_spooky"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:deer_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:deer_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:deer_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demogorgon_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demogorgon_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demogorgon_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demogorgon_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demogorgon_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demon_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demon_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demon_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:drill_dash"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:effigy_sound"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_despawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_kills"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_squelch"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_static"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_teleport"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:facehugger_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:facehugger_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:facehugger_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:facehugger_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_aggro"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:flowers_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:flowers_fight_ost"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:flowers_whistle_damage"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:freddy_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:freddy_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:freddy_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:freddy_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:freddy_lullaby"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:fresno_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:fresno_happy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:fresno_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:fresno_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_ambience"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_blaster_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_blaster_summon"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_disapear"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ghost_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ghost_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ghost_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ghostface_knife_activate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:goji_breath"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:goji_buildup"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:goji_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_idle_angered"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_nomore"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_vomit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:granny"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gray_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gray_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gray_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gray_ost"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:grunt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:grunt_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:grunt_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:grunt_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:grunt_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:holy_water_splash"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:holy_water_throw"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:horror_sans_action"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:horror_sans_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:horror_sans_tp"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hypno_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hypno_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:im_dead"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:invasion"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jason_kikiki"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jason_ressurect"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jason_stinger"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jeff"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jeff_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jeff_sleep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jumpscare_baldi"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:knock"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:krasue_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:krasue_scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:laghingjack_ambience"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:laghingjack_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:laughingjack_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:leatherface_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:leatherface_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:leatherface_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:leatherface_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:level_0_mood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:level_0_ost"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:level_0_sounds"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lifeform_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lifeform_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lifeform_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lifeform_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lighthead_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_aggro"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_alone"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_bd_dies"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_bd_kills"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_cry"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_hurt_near_bd"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_multiple"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_spot_player"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:michael_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:michael_spotted"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mimicry_dash"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mimicry_hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mimicry_sweep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:monitor_break"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mother_ship_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mother_ship_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothman_aggro"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothman_fly"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothman_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothman_land"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mx_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mx_jump"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_sting"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_stinger"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:myers_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:namesis_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:necoarc_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:necoarc_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:necoarc_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nemesis_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nemesis_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nemesis_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nemesis_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nemesis_stars"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:noc_000_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_aggro"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:npc_000_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:npc_000_far"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:npc_000_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:npc_000_near"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:npc_000_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ocarina"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ovamorph_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:page_pickup"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:painted_sword_hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:painted_sword_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:painted_sword_sweep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pasta_night"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_bb_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_bb_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_mangle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_puppet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_caster_confirm"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_caster_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_caster_lockon"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_caster_shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_caster_tracking"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_cloak"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_console"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_decloak_water"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_distraction"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_hurt_alien"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_scan"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_uncloak"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:proxies_breathing"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pyramidhead_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pyramidhead_drag"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pyramidhead_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pyramidhead_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:raatma_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:raatma_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:raatma_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:raatma_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:raatma_scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rabbids"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rake_scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:raygun"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:red_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:red_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:red_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:red_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rend_slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rex_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_roar_novel"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rift_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rolling_giant_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sadako_24"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sadako_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sadako_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sadako_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sadako_tv"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sans_ost"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sawrunner_ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sawrunner_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sawrunner_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sawrunner_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:screampillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:seedeater_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:seedeater_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:seedeater_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sh_siren"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sh_static"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:shotgun_cocking"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:shotgun_shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:simon_ost"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sirenhead_siren"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sirenhead_sonicboom"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sirenhead_stomp"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sirenphone"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:six_oye"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:slender_ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:slender_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:slender_jumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:slender_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:smile_dog_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:smile_dog_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:smile_dog_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:smile_dog_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sonic_jump"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sonicexe_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sotiris_stinger"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:specimen_9_boss"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_jumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:squidward_redmist"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:squidward_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stephano_equip"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stephano_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stopsign_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stopsign_equip"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stopsign_hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stopsign_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stud_footstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:subject3_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:suicidemouse_jumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sweep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tailsdoll_jumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tinky_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tinky_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tinkywinky_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tinkywinky_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tinkywinky_jumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:trimming_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:trimming_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:trimming_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_bill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_billy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_boiled"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_courage"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_cove"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_clark"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_selene"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_fleshpit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_frankenstein"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_gemini"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_local58"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_max"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_needle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_nomore"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_put_tape"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_shamrock"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_static"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_wyoming"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vampire_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vampire_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vampire_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vita_mimic_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vita_mimic_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vita_mimic_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:wendigo_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:wendigo_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:wendigo_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:wf_pistol"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:whiteface_ambience"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:whiteface_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:whiteface_scream"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:x1_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:x1_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:x1_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:x1_slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:x1_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:xenomorph_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:xenomorph_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:xenomorph_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:xenomorph_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:xenomorph_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:zack_laugh"
+		}
+	]
+}

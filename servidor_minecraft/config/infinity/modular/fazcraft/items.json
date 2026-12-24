@@ -1,0 +1,2628 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "fazcraft:advent_calendar"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:arcade_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:arcade_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:astro_carpet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:astro_wool"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:baker_chica_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:baker_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_boy_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_boy_figurine"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_boy_halloween_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_boy_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_boy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:balloon_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bb_hat_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bb_pal"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bb_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bb_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:beacon_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bite_late_night"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:black_heart_bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:black_heart_bonnie_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:black_heart_bonnie_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:black_heart_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:black_ice_frostbear_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:black_ice_frostbear_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:black_ice_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:blank_cassette"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_bites"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_bites_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_bites_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_carved_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_halloween_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_jack_o_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_ornament"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_ornament_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_pal"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_popsicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnie_stained_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:boo_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:boo_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:broken_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:broken_glass_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:broken_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bubble_cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bubble_cloud_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:buccaneer_bounty"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bunny_headband_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:burrito"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cactus_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cactus_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cake_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cake_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cake_cake_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:candy_cadet_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:candy_cane"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:candy_corn"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:candy_hearts"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:candy_pail"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cannon_meatball"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:carol_bell"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:celebrate_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:celebrate_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:charging_battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:charging_station"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cheese"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chewy_treat"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_bib_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_carved_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_halloween_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_jack_o_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_of_the_sea"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_ornament"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_ornament_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_popsicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chica_stained_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chicas_skinny_taco"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:child_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:child_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chimichanga"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_bar"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_bonnie_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_box"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_coal"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:christmas_lights"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:christmas_lights_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:christmas_present"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:christmas_present_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:christmas_stocking"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cinematic_bonnie_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cinematic_chica_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cinematic_foxy_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cinematic_freddy_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cloud_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cockroach_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:confetti"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:confetti_christmas"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:confetti_easter"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:confetti_halloween"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:confetti_valentines"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cooked_rat"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:corn_crop"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:corn_kernels"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:corn_on_the_cob"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:corner_cobweb"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:crash_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:crash_door_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:creepin_towards_the_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:crudlet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cupcake_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cupcake_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cupshroom_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:curtain_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:curtain_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:custom_burrito"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:custom_chimichanga"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:custom_taco"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:dead_cockroach"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:dead_rat"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:depleted_battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:desk_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:devilish_delight"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:directors_camera"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:directors_camera_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:disappointment"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:door_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:door_button_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:dreadbear_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:easter_bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:easter_bonnie_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:easter_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:easter_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:easter_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:easter_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:eat_n_cry"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:eggnog"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:el_chip_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:el_chips_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:el_chips_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:el_chips_tortilla_chips"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:elf_bonnie_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:ella_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:employee_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:employee_handbook"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:employee_vest_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:enby_bathroom_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:enby_bathroom_sign_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:enchanted_foxy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:enchanted_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_02_component"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_02_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_02_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_02_parts"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_02_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_02_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_parts"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endoplush_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endoplush_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endoskeleton_component"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endoskeleton_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endoskeleton_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endoskeleton_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:excavator_freddy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:excavator_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fajitas"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fake_corn"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fallen_endo_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fallen_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:faulty_transponder"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:faz_coin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fazbar"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fazbear_flan"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fazcam"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fazzies"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:festive_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:firework_freddy_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:firework_freddy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:firework_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:flamethrower_bare_endo_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:flamethrower_endo_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:flamethrower_skin_plushsuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:flash_beacon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:flashlight_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fluorescent_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:food_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:food_station"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_carved_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_cove_cooler"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_halloween_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_jack_o_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_ornament"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_ornament_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_popsicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxy_stained_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fredbear_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_carved_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fazbear_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fazbear_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fazbear_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fazbear_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fazbears_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fazbears_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fazblock"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_frostbear_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_fudgebar"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_halloween_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_jack_o_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_ornament"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_ornament_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_pal"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_popsicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddy_stained_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddys_faztato"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frequency_resonator"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fried_chica"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbear_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbear_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbear_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbear_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbear_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbears_frozen_land_pinball"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbears_frozen_land_pinball_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbite_balloon_boy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbite_bb_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbite_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frosted_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frosted_glass_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frying_pan"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frying_pan_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fudge"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fungal_chica_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fungal_chica_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gingerbread_boy"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gingerbread_foxy_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:glam_wraps"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gobblinz"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_carved_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_cupcake_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_fazblock"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_ornament"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_ornament_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_freddy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_jack_o_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:golden_rose"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:goodie_bag"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:granite_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:granite_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:granite_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:grimm_foxy_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:guitar"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:handunit"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hanging_bats"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hanging_hearts"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hanging_snowflakes"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hanging_stars"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:happy_halloween_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:happy_halloween_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hatterang"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:haunted_cauldron"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:haunted_monitor"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:heart_balloon"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:heart_balloon_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:heart_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:heart_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:holiday_spirit_christmas"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:holiday_spirit_easter"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:holiday_spirit_halloween"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:holiday_spirit_valentines"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:holly"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hook"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hoppy_easter_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hoppy_easter_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hot_cocoa"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hotdog"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:house_of_the_bear_2_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:house_of_the_bear_2_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:house_of_the_bear_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:house_of_the_bear_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:icicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:impulse_balloon_boy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:impulse_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jack_o_bonnie_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jack_o_chica_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jj_eye"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jj_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jj_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jj_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jj_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jjcpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jumbo_freddy_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:katz_black_licorice"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:kids_drawings"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:kids_drawings_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:kitchen_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:kitchen_pot"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:kitchen_pot_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:large_egg_balloon_boy"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:large_egg_gold"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:large_egg_mangle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:large_egg_toy_bonnie"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:large_egg_toy_chica"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:large_egg_toy_freddy"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lavender_dollop"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_eat_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_eat_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_party_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_party_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_party_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_party_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_play_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_play_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_rock_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lets_rock_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:light"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:light_15"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:light_5"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:light_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:light_button_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:light_kill"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:logic_chip"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lone_berry_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lone_berry_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangle_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangle_halloween_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangle_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangle_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangle_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangle_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangle_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:meat_bites"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:melted_chocolate_bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:melted_chocolate_bonnie_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:melted_chocolate_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mens_bathroom_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mens_bathroom_sign_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:merry_christmas_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:merry_christmas_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:merry_christmas_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:merry_christmas_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:monitor"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:montys_fiesta_pizza"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:moondrop"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mr_cow"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:multi_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:multi_button_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:nebraska_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:nebraska_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:neon_jukebox"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:neon_jukebox_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:nightmare_puffs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:nightmare_puffs_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:nightmare_puffs_bowl"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:office_chair_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:office_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:paper_pal_bb"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:paper_pal_bonnie"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:paper_pal_freddy"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:paper_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:parts"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:party_hat"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:party_hat_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pegward_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pirate_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pirate_plunderbar"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizza"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizza_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizza_box"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizza_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizza_place_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizza_place_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizza_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_chair_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_dark"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_dark_grime"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_dark_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_dark_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_grime"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_grime_lower"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_grime_upper"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:pizzeria_wall_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:plastic_balls_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:popcorn_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:present"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:present_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:prizes_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:prizes_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:puppet_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:puppet_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:purple_curtain_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:purple_curtain_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:quesadilla"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rat_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:recharging_battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:recharging_station"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:red_curtain_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:red_curtain_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:red_remnant"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:remnant"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:remnant_deposit_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:remnant_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:restrooms_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:restrooms_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rose_petals"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:roxys_rockin_nachos"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqfsfasxc_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqfsfasxc_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:santa_freddy_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:santa_freddy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:santa_hat_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:santa_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:savethem_cabinet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:savethem_cabinet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:security_badge_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:security_camera"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:security_camera_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:shadow_core"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:shamrock_freddy_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:shamrock_freddy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:shamrock_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:showstage_controller"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:showstage_moon"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:showstage_moon_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:showstage_sun"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:showstage_sun_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:shreddy_mask"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:shreddy_mask_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:shreddy_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:sloppy"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:small_monitor"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:small_monitor_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:snow_chica_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:snowglobe"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:sodaroni"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:spafreddy_and_meatballs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:sparky_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:speaker"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:speaker_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:springlock"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:squirmy"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:star_topper"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_bonnie_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_bonnie_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_chica_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_chica_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_foxy_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_foxy_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_freddy_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:starring_freddy_poster_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:staycalm"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:stockings"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:stockings_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:strombonnie"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:stuffed_suit_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:sundrop"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:swamp_balloon_boy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:swamp_bb_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:swamp_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:table"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:taco_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:talking_in_your_sleep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:teddy_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:teddy_toy_freddy_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:teethy_chew"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:telephone_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:third_eye"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:thirty_two_ounce_freddy_fountain_drink"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_alt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_alt_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_alt_blue_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_alt_blue_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_alt_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_alt_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_blue_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_blue_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_brown"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_brown_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_brown_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_cyan"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_cyan_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_cyan_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_gray"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_gray_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_gray_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_green_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_green_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_light_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_light_blue_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_light_blue_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_light_gray"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_light_gray_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_light_gray_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_lime"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_lime_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_lime_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_magenta"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_magenta_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_magenta_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_orange_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_orange_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_pink_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_pink_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_purple"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_purple_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_purple_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_yellow_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tile_yellow_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tinkerer_bonnie_skin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tinkerer_skin_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tltfnaf_1_cassette"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tltfnaf_2_cassette"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tomato"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tomato_crop"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tomato_sauce"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tomato_seeds"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toreador_march"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tortilla"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_armor_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_armor_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_armor_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_armor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_bonnie_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_bonnie_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_bonnie_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_bonnie_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_bonnie_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_caterpillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_chica_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_chica_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_chica_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_chica_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_chica_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_chica_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_freddy_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_freddy_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_freddy_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_freddy_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_freddy_plush_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_freddy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_robot"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toy_telephone"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:trash"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:trash_bag"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:trash_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:trash_can"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:ugly_christmas_sweater_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:valentines_day_poster"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:vent_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:vent_cover"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:vent_cross"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:vent_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:vent_straight"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:vent_triple_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:vinyl_cupcake"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_bear"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_bear_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_bunny"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_bunny_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_chicken_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_fox"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_animal_fox_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_heart_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_snowflake"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_snowflake_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wall_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:warning_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:warning_sign_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wax_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:waxed_trash_bag"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wet_floor_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wet_floor_sign_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wicked_carved_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wicked_jack_o_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wide_cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wide_cloud_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:william_whopper"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wire_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wires"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wither_petals"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_bonnie_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_bonnie_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_bonnie_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_bonnie_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_bonnie_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_bonnie_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_freddy_cpu"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_freddy_lure"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_freddy_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_freddy_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:withered_freddy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:womens_bathroom_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:womens_bathroom_sign_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wreath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wreath_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:yellow_rabbit_drawing"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:yellow_rabbit_drawing_block"
+		}
+	]
+}

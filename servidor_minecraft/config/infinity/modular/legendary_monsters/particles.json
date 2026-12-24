@@ -1,0 +1,152 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:annihilation_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:annihilation_geyser"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:annihilation_nuke"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:beam"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:big_green_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:big_orange_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:black_hole"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:chorus_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:dimensional_bomb"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:dimensional_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:flame_static"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:ghostly_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:ghostly_soul_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:green_fire_strike"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:ground_annihilation_nuke"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:ground_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:ground_soul_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:lm_cosy_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:purple_shulker_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:red_soul_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:shulker_confetti"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:shulker_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:shulker_wind"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:small_green_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:small_soul_fire_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_explosion_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_pillar_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_shoot_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_strike"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_strike_red"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:tornado"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:tornado_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:warning"
+		}
+	]
+}

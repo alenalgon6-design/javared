@@ -1,0 +1,36 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "mca:anvils"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:chests"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:iron_bars"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:iron_doors"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:storage_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:tombstones"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:town_center"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager_pathfinding_collision_checks"
+		}
+	]
+}

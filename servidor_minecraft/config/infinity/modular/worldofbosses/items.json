@@ -1,0 +1,100 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:aesegull_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:ancient_wizard_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:crimson_vampire_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:dark_mask_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:electric_head_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:ender_ordnance_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:flame_ball"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:flaming_berserker_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:frost_magma_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:froverlord_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:hand_head_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:headless_horseman_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:knight_garent_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:man_of_water_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:merciless_assassin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:mono_eyed_skeleton_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:prismarine_watcher_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:sand_giant_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:shuriken_sprite"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:skeleton_demon_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:stone_guard_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:the_eye_of_flesh_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:volcanium_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "worldofbosses:vulcan_spawn_egg"
+		}
+	]
+}

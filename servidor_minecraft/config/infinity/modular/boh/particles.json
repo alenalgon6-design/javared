@@ -1,0 +1,56 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "boh:angler_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bite_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:blood_fall"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:confetti"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crow_feather_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gray_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hypno_shot"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mimicry_sweep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothmansonicattackparticle"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:painted_sword_sweep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rend_sweep"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rift_tear_particle"
+		}
+	]
+}

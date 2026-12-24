@@ -1,0 +1,1584 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "boh:analog_television"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analog_tv_boiled"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analog_tv_sadako"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analog_tv_static"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analogtvsadakoc"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:angler_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ao_oni_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:applalypse"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_ceiling_filler"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_ceiling_tile"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_socket"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_walls"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_walls_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_walls_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baldi_ruler"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:baldi_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:base_tv_event"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ben_drowned_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_drill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_daddy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:big_top_burger"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_wallnut_sappling"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_stripped_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_stripped_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:black_walnut_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:blood_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bloodstone_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:boiled_one_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bon_the_rabbit_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:boom_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bowl_creepypasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:broken_camera"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:bruce_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:camera_obscura"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:candy_basket"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:candy_corn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:cartoon_cat_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:carved_white_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:caveman_cutout"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:celebi_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chainsaw"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chestburster_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:chucky_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:cooked_venison"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crow_mauler_document"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crow_mauler_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crucifix"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:crucifixitem"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:death_horse_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:deer_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:deer_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demogorgon_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demon_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demonic_horn"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:demonic_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:desire_edge"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:diaper_armor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_2011_x"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_angler"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_ao_oni"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_baldi"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_bateman"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_ben_drowned"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_bendy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_bigdaddy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_bon"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_bruce"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_cartooncat"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_chucky"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_demogorgon"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_figure"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_flowers"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_ghostface"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_goji"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_gold"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_grunt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_hypno"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_isaac"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_jane"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_jason"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_jeff"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_kirie"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_krasue"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_leatherface"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_mothman"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_mx"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_myers"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_nemesis"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_nothing_there"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_predator"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_proxies"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_ratmaa"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_rexy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_rollinggiant"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_scissorman"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_smile_dog"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_springtrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_squidward"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_subject_3"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_suichi"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_suicide_mouse"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_tailsdoll"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_vita"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_white_face"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:document_xenomorph"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_stripped_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_stripped_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dogwood_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:drawing_slender"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:dream_catcher"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ectoplasm"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:elegyof_emptiness"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:escape_nightmare_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exe_boots_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:exotic_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:eyeless_jack_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:facehugger_face"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:facehugger_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:famine_horse_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:figure_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:flatwoods_monster_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:flowers_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:freddy_claw"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:freddy_krueger_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:fresno_nightcrawler_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:fried_gill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:fuwatti_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gametable"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_block_exit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_block_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_block_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gaster_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ghost_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ghost_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ghostface_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:giant_scissor"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:glowblock_figure"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:goji_head_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:goji_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gojibreath"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gold_lost_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:grafton_monster_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gray_alien_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:grunt_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gummy_drops"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gun_with_one_bullet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hanging_lights"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hanging_lights_corner"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hatreds_end"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:haunted_paper"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hemotorrent"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hilt_of_a_blacksmith"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:holy_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:holy_water_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hoodie_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:hypno_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:icon_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:icon_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:icon_3"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:icon_4"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ink_demon_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:isaac_foster_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jackalope_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:james_sunderland_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jane_the_killer_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jar_o_wisp"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jason_voorhees_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jasons_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jeff_the_killer_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jelly_bean"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:killer_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:killers_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:kindness_flower"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:kirie_himuro_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:krampus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:krasue_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:laughing_jack_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:leatherface_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lifeform_effigy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lifeform_growth"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lifeform_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lit_scarecrow"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lit_white_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:little_sister_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:liver"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:lollipop"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:machete"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:martian_drone_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:masky_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:massacre_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:miasma"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:michael_davies_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:michael_myers_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mimicry"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:monstrous_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothling_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothman_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mothmanbast"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_day_theme"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_destroyed_kingdom"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_endless_hunger"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_flowers"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_heaven_says"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_hey_its_me"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_lavender"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_majin"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_neutral_01"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_otherside_enigma"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_promise"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_smashing_windshields"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_touchtone"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_turn_the_lights_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_disc_whitenoiz"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:music_discs_boys"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:mx_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nemesis_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:nothing_there_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:npc_000_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ovamorph"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ovamorph_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:painted_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:party_popper"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:patrick_bateman_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pepper_mint"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pestilence_horse_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_bb_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_chica_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_foxy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_freddy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_mangle_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:phantom_puppet_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pipe_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pipe_burst"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:plunger"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:poker_night"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:polaroid_icon"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:predator_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pretzel"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pumpkin_guy_document"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pumpkin_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pumpkin_player_lightsoruce"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pumpkin_player_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pyramid_head_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:raatma_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rake_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rat_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ratazana_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ray_gun"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ray_gun_projectile"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:red_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rexy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rift_stabilizer"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:rolling_giant_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:russian_sleep_experiment_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sadako_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_stripped_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_stripped_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sassafras_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:saucer_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:scarecrow"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:schizosledge"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:scissorman_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:seed_eater_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:shank_pop"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:simons_book"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:singed_dream_catcher"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_stripped_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_stripped_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_trap_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sinistree_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:siren_head_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sirenphone"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:skeleton_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:slender_man_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:smile_dog_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:sonic_exe_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:souichi_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:soul_stealer"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:specimen_9_boss_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:specimen_9_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:spinel"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:spinel_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:spinel_ore_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:springtrap_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:squidward_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stephano"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stiltwalker_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stop_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stud_baseplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:stud_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:subject_3_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:suicide_mouse_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:swamp_monster_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tactical_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:taffy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tails_doll_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:taperecorderbaldi_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:the_great_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:the_slasher"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:trimming_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_even_no_more"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_bart"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_bill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_billy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_clark"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_courage"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_cove"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_fleshpit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_frankenstein"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_gemini"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_local_58"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_max"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_needle_mouse"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_operator"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_selene"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_shamrock"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_wyoming"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:twig_trap"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:unicorn_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vampire_blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vampire_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vampire_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:venison"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vhs_tape"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vita_crawl"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:vita_mimic_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:voodoo_doll"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:walnut"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:war_horse_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:wendigo_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:werewolf_dummy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:werewolf_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:werewolf_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:werewolf_teeth"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:wf_pistol"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:whispering_thorns_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:white_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:whiteface_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:whitefaceheart"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:willowisp_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:witch_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:xenomorph_blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:xenomorph_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:zacks_scythe"
+		}
+	]
+}

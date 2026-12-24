@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:eepy"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ginkgo_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:golden_ginkgo_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:golden_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:impact_stun"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ooze_bubble"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:popping_bubble"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:snowflake"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tar_bubble"
+		}
+	]
+}

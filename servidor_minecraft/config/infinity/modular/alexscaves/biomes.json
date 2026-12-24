@@ -1,0 +1,46 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Color": 0
+			},
+			"weight": 1.0,
+			"key": "alexscaves:abyssal_chasm"
+		},
+		{
+			"data": {
+				"Color": 15877048
+			},
+			"weight": 1.0,
+			"key": "alexscaves:candy_cavity"
+		},
+		{
+			"data": {
+				"Color": 0
+			},
+			"weight": 1.0,
+			"key": "alexscaves:forlorn_hollows"
+		},
+		{
+			"data": {
+				"Color": 0
+			},
+			"weight": 1.0,
+			"key": "alexscaves:magnetic_caves"
+		},
+		{
+			"data": {
+				"Color": 10601538
+			},
+			"weight": 1.0,
+			"key": "alexscaves:primordial_caves"
+		},
+		{
+			"data": {
+				"Color": 0
+			},
+			"weight": 1.0,
+			"key": "alexscaves:toxic_caves"
+		}
+	]
+}

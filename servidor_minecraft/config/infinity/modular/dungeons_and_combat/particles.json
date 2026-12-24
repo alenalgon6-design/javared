@@ -1,0 +1,24 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_sparkle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloody_arrow_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:soul_proyectile_particle"
+		}
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 7329458,
+				"Instant": true
+			},
+			"weight": 1.0,
+			"key": "naturalist:antivenom"
+		}
+	]
+}

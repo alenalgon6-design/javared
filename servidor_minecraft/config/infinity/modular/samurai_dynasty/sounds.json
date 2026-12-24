@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "samurai_dynasty:gun_hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "samurai_dynasty:gun_reload"
+		},
+		{
+			"weight": 1.0,
+			"key": "samurai_dynasty:gun_reload_drop"
+		},
+		{
+			"weight": 1.0,
+			"key": "samurai_dynasty:gun_shoot"
+		}
+	]
+}

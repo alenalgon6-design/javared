@@ -1,0 +1,121 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:annihilation"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 11141120,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:bleeding"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:broken_armor"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 3124687,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:chorus_infection"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:curse_of_desert"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 11141120,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:fear"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 3124687,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:freeze"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:gravity_pull"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:low_attack_reach"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 542834,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_fracture"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 11141120,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_rage"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:stun"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 1179392,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:unbreakable"
+		}
+	]
+}

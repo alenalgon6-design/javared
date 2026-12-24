@@ -1,0 +1,96 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "enderitemod:cracked_enderite_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_bow"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_crossbow"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_elytra"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_elytra_seperated"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_respawn_anchor"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_scrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_shears"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_shulker_box"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderitemod:enderite_upgrade_smithing_template"
+		}
+	]
+}

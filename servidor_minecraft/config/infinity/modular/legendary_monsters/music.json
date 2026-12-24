@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:cloud_golem_music"
+		},
+		{
+			"weight": 1.0,
+			"key": "legendary_monsters:cloud_golem_music_stereo"
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "tombstone:grave_guardian"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "tombstone:spectral_wolf"
+		}
+	]
+}

@@ -1,0 +1,156 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:ace_of_iron"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:aether_glazed_cupcake"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:bellringer_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:bellringer_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:blossoming_mind"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:bone_raker"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:caged_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:cocktail_cutlass"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:dame_fortuna_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:dame_fortuna_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:depth_star"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:devils_ante"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:dusk_key"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:fortunes_favor"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:fossil_bait"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:haunted_bell"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:marshy_delight"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:mossy_tooth"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music_disc_bellringer"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music_disc_fortuna"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music_disc_rosalyne"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music_disc_swampjaw"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:passages_toll"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:petal_cream"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:phantoplasm"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:rosalyne_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:rosalyne_head_cracked"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:rosalyne_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:slicers_dice"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:spectres_eye"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:spectres_grasp"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:swampjaw_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:swampjaw_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:tomb_planter"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:twilights_thorn"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:velvet_fortune"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:violet_bloom"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:wilted_ideals"
+		}
+	]
+}

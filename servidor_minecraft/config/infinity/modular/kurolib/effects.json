@@ -1,0 +1,148 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -9173755,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:aggression"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -9175040,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:bleeding"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -10087661,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:choking"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:clumbsy"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:coughing"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -16777216,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:fear"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:flashbanged"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:handless"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:hypnosis"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:hypnotized"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:insomnia"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -14013910,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:locked"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:paranoia"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -10237150,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:radiation"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6847950,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:sleep"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kurolib:tinnitus"
+		}
+	]
+}

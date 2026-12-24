@@ -1,0 +1,2948 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_blazing_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_fists"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_greathammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_molten_blazing_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_puddle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:almond"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:amethyst_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:amethyst_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:amethyst_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:amethyst_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:amethyst_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_armor_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_armor_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_armor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_fang"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:armor_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:avarice_mask_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:barros_luco"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bear_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_electric_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_electric_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_electric_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_electric_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:black_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blacksmith_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blacksmith_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blacksmith_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blacksmith_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blacksmith_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blazing_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blazing_core"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blazing_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blazing_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bleesed_gold_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_amulet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_bandages"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_beetle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_dust"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_axe_war"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_fist"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_gold_twin_blade"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_rogue_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_rogue_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_rogue_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessed_smithing_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blood_orb"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blood_vial"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloody_cult_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloody_cult_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloody_cultist_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloody_dye"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloodymancer_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloodymancer_cultist_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloodymancer_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloodywarden_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bloodywarden_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blue_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blue_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blue_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blue_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blue_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bone_planks_trap_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bottled_acid_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bottled_fairy_dust"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bounty_hunter_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bounty_hunter_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bounty_hunter_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bounty_hunter_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:broken_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:broken_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_barbarian_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_brick"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_engine_core"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_hand_drill"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_tiles_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_tiles_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_tiles_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_war_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bucket_of_cheese"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:centinel_armor_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:centinel_armor_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:centinel_armor_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:centinel_armor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ceremonial_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:chalice"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:chalice_blood_indestructible"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:chalice_impure_indestructible"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:chalice_indestructible"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:chalice_with_blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:chalice_with_impure_blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:champion_belt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:champion_brazier"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:champion_brazier_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cheese"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobalt_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobalt_greataxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobalt_long_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobalt_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobblestone_brick"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobblestone_brick_mossy"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobblestone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobblestone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cobblestone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:combat_style_manual"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:compat"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cooked_reptile_meat"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_axe_war"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_greathammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:copper_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:corroding_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:counselor_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:counselor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:counselor_skull_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_bloodweave_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_brick"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_flask"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_long_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_scythe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_sickle_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_smithing_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_sovereign_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_tiles_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_tiles_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_tiles_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_shard"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cryolite_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crystal_fists"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crystal_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crystal_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crystal_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:curse_molten_blazing_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_blazing_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_molten_blazing_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_molten_blazing_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_molten_blazing_fist"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_molten_blazing_greathammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_molten_blazing_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_molten_blazing_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_molten_blazing_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_silk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:cursed_steel_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dark_metal_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dark_metal_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dark_metal_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dark_metal_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dawn_breaker_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:delta_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:deserter_armor_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:deserter_armor_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:deserter_armor_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:deserter_armor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:deserter_steel_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:desolate_dirt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_claymore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_metal_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_metal_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_metal_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_metal_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:diamond_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:divine_blood_vial"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:divine_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_dagger_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_dagger_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_dagger_ice"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_dagger_lightning"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_greatsword_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_greatsword_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_greatsword_ice"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_greatsword_lightning"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_lance_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_lance_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_lance_ice"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_lance_lightning"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_sword_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_sword_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_sword_ice"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragon_sword_lightning"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonium_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonium_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonium_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonium_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_fire_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_fire_katana"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_fire_long_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_fire_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_fire_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_fire_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_ice_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_ice_katana"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_ice_long_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_ice_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_ice_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_ice_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_lightning_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_lightning_katana"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_lightning_long_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_lightning_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_lightning_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dragonsteel_lightning_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_long_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_scrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_scythe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ebony_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:egyptian_beer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_planks_trap_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_oak_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:elden_sensu_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:eldrich_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:electric_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:electric_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:electric_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:electric_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:electric_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:enchanted_fairy_dust_apple"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ernos_fang"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ernos_fang_necklace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ernos_fur"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ernos_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:essence_of_kamath"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:essence_of_sunleia"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:estus_flask"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:executioner_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:exiled_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:exiled_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:failure_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fairy_dust"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fairy_scepter"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fairy_wing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fairy_wings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fang_necklace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fire_dragonsteel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fire_dragonsteel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fire_dragonsteel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fire_dragonsteel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:flaming_gloves"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fleshy_cloth"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fleshy_cloth_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:flower_fairy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:forging_of_essences"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:forgotten_knight_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:forgotten_knight_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:forgotten_knight_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:forgotten_knight_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fractured_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fractured_vex_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ghoul_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:gigant_scorpion_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:gold_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_glaive"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_lance_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:golden_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:gray_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:green_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:green_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:green_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:green_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:green_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:heavy_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:heavy_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hell_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hermit_witch_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:high_priest_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hood_of_shame_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:horde_torch_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:horus_klauen"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:horuso_feather"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:horuso_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hunter_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hunter_cape"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ice_dragonsteel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ice_dragonsteel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ice_dragonsteel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ice_dragonsteel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igenous_molten_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous_blackstone_brick"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous_blackstone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous_blackstone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous_blackstone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:igneous_ore_netherrack"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:imposing_soul"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:infernus_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_greataxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_mace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_metal_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_metal_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_metal_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_metal_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_rapier"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:iron_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_armor_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_armor_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_armor_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_armor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_music_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:klauen_necklace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:lady_blaze_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:light_smithing_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:lightning_dragonsteel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:lightning_dragonsteel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:lightning_dragonsteel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:lightning_dragonsteel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:linen_bundle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:linen_cloth"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:linen_rope"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:lisianthus"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:long_katana"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:long_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mantle_of_the_demon_king_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mantle_of_the_demon_king_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mantle_of_the_demon_king_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mantle_of_the_demon_king_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mead"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mimic_eye"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mimy_chest_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_fists"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_greathammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_blazing_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_bone_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_bone_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_bone_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_cryolite_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_axe_ii"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_greataxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_dark_steel_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_knight_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_knight_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_knight_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_knight_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molten_smithing_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:monarch_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:monarch_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:monarch_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:monarch_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:monarch_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:morning_star_mace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle_of_acid_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle_of_ammit_powder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle_of_blaze_powder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle_of_blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle_of_poison"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle_of_toxin"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mortar_and_pestle_of_wither"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mummy_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_greathammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:neptunium_trident"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_claymore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:netherite_trident"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:nullfire_amulet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:oath_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:old_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:old_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:oni_slayer_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:oni_slayer_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:oni_slayer_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:oni_slayer_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:palehand_minion_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:palehand_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:pitchfork_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:pitchfork_spear"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:prisoner_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:prisoner_skull_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:processed_antidote"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:pyro_knight_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:pyromancer_scepter"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:raw_crimson"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:raw_crimson_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:raw_molten_dark_steel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:raw_silver"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:raw_silver_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:raw_titanium"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:raw_titanium_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:red_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:red_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:red_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:red_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:red_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:remanent_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:reptile_meat"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ring_of_life"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ring_of_the_eternal_resting"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ritual_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:roasted_scorpion_tail"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:rogue_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:rogue_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:rogue_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:rogue_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:rotten_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:royal_skull_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:royal_steel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:royal_steel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:royal_steel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:royal_steel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:royal_steel_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:rusty_bronze_plates"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sacrificial_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_axe_war"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_fist"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_golem_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_tiles_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_tiles_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_tiles_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_twin_blade"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstorm_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstorm_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sanguine_scepter"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sapphire_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sapphire_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sapphire_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sapphire_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sapphire_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:saw_cleaver_glaive"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:saw_cleaver_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:scepter_of_compensation"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:scorpion_claw"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:scorpion_tail"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_carrot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_deepslate_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_spear"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:silver_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_chest"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_deserter_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_head"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_mimic_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:slimy_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:slimy_tongue"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:solar_emblem"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:soul_bottle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:spike_trap"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_axe_ii"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_greataxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_shoulder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_tomahawk_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_wolf_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_wolf_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:stone_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:stone_lance"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:stone_mace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:stone_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:stone_spear"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_armor_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_armor_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_armor_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_armor_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_hand"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_light_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_music_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunrise_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunrise_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_aberrator_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_grave_watcher_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_gravedigger_greataxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_gravedigger_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:thirsty_necklace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tin_dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tin_greathammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tin_mace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tin_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titan_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titan_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titan_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titan_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_deepslate_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_dragon_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_sickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:titanium_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tohi_smithing_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tombwarden_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tombwarden_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:torture_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:totem_of_sacrifice"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:true_claymore"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:true_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:vagabond_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:vagabond_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:vagabond_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:vagabond_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:weakness_despawn_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:weakness_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:white_dragon_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:white_dragon_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:white_dragon_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:white_dragon_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:white_dragon_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:whole_cheese"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wolf_steel_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wolf_steel_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wolf_steel_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wolf_steel_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wooden_battle_staff"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wooden_greathammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wooden_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wooden_knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wooden_mace"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wooden_shield"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wooden_staff"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wulfrum_greatsword"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wulfrum_katana"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wulfrum_rapier"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wulfrum_shield"
+		}
+	]
+}

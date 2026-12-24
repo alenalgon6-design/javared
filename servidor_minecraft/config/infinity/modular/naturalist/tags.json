@@ -1,0 +1,68 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "naturalist:alligator_egg_layable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:butterflies_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:cattail_placeable"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:dragonflies_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:ducks_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:fireflies_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:komodo_dragons_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:moths_attracted_to"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:ostrich_egg_layable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:rhino_charge_breakable"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:scorpions_spawnable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:shellstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:snail_shell_blacklist"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:tortoise_egg_layable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:vulture_perch_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "naturalist:vultures_spawnable_on"
+		}
+	]
+}

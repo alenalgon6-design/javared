@@ -1,0 +1,272 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_in_the_ground"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:apollo"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bite_sound"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blood_oath_ability"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_flask"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dagger_fire_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dagger_ice_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:dagger_lightning_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:death_mark"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:estus_effect"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fairy_power_up"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fairy_spell"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fire_fist"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fire_hammer_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fire_slash_01"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:flower_fairy_ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:flower_fairy_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:flower_fairy_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_fire_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_fire_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_fire_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_ice_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_ice_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_ice_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_lightning_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_lightning_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:greatsword_lightning_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:high_priest_ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:high_priest_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:high_priest_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_combo_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_great_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_ground_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:kamath_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:katana_slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:katana_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:magic_boost"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mimic_ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mimic_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:mimic_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molotov_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:molotov_throw"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:palehand_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:palehand_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:pride_before_the_fall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_golem_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_golem_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sandstone_golem_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:saw_cleaver_changue"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_armored_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_armored_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:skull_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:spear_fire_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:spear_ice_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:spear_lightning_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:speed_magic_sound"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:summon_ewffect"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:sunleia_spawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tale_swing"
+		}
+	]
+}

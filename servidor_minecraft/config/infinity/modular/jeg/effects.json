@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:blinded"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:bullet_protection"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:deafened"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:player_bullet_protection"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:popped"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:resonance"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:smoked"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 0,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "jeg:trickshotted"
+		}
+	]
+}

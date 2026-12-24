@@ -1,0 +1,1004 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_devastating_sweep"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_flex"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_grumble1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_grumble2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_grumble3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_gungnir_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_helheim_quake1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_helheim_quake2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_investigating"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_precise_strike"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_slither"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_swipe"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:atroxiia_underwater_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:bleeding_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_armor_ability"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:blood_tempest_armor_dodge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:brushing"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_double_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fire_body_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fire_body_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_fire_body_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_flap"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_flex"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_grumble1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_grumble2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_grumble3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_landed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_magma_volley"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:cindervane_takeoff"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_nucleus_summon"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_nucleus_summon_phase_2_and_3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_swarm_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_swarm_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_swarm_idle0"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_swarm_idle1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconian_swarm_idle2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconic_codex_flip"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconic_crucible_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconic_crucible_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:draconic_crucible_smelting"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragon_dive_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_armor_double_jump"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_armor_flap"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:dragonlord_armor_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_body_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_bulldozer_enter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_bulldozer_exit"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fire_breath_end"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fire_breath_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_fire_breathing"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_flap"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_flex"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_grumble1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_grumble2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_grumble3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_investigating"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_landed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_leap"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level1_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level1_shoots"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level2_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level2_shoots"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level3_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_level3_shoots"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_magma_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_phase2_enter"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_phase2_exit"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_phase2_landed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_air"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_skyfall_phase2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_stomp"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_takeoff"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_toor_shul"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_ultimate"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_ultimate_air"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_ultimate_end"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_ultimate_end_air"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_ultimate_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_ultimate_start_air"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_wing_swipe"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ignivorus_yol"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_about_to_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_actually_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_dash_forward_right_cross"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_dash_forward_spin_slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_dodge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_dodge_liver_shot"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_drink"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_embarrassed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_hmm_gardener"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_hmm_trader"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_jab_jab_hook"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_jab_jab_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_left_jab"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_left_jab_right_cross"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_left_jab_right_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_orthodox_retreat_to_drink"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_orthodox_retreat_to_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_orthodox_throw_projectiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_reaction_to_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_right_hook"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_right_hook_uppercut"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sigh"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_brandishes"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_dodge_parry"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_quick_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_retreat_to_drink"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_retreat_to_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_slash_stab_stab"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_swing_slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_to_orthodox"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_sword_unsheathe"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_trade_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_trade_stop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:ivy_voice_blip"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:latcher_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_landed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:mossback_toxin"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_grumble1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_grumble2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_grumble3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:nulljaw_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:plucking"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_dash"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_dive_impact"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_dive_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_dodge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_flap"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_flex"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_ground_rend"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_grumble_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_grumble_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_grumble_3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_horngore"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_investigating"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_landed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_lightning_beam_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_lightning_beam_stop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_lightning_beaming"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_summon_storm"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_summon_storm_air"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:raevyx_takeoff"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_chin_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_flex"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_ground_eating"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_ground_eating_cancel"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_ground_eating_shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_grumble1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_grumble2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_grumble3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_slam"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_slam2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:stegonaut_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:swarm_battle_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_bite1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_bite2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_bucking"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_claw"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_flex"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_flex2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_grumble1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_grumble2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_grumble3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_guarding"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_horngore"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_investigating"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_parry"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_phase1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_phase1_underwater"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_phase2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_phase2_dash"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_phase2_underwater"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_slash_barrage"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_tail_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:varasuchus_tail_swipe"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_breath_end"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_breath_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_breathing"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_burrow_exit"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_burrow_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_burrow_move"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_claws"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_dash_backwards"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_dash_forward"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_die"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_dodge"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_eat"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_enter_burrow"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_flap"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_grumble1"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_grumble2"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_grumble3"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_horn_gore"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_investigating"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_landed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_ball_ready"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_poison_ball_shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_roar_air_water"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_slammed"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_slamming"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:volitans_takeoff"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:whettled_strike"
+		},
+		{
+			"weight": 1.0,
+			"key": "saintsdragons:whettled_strike2"
+		}
+	]
+}

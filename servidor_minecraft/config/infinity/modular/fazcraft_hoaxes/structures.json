@@ -1,0 +1,81 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "fazcraft_hoaxes:cake_takin_arcade"
+			},
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:cake_takin_arcade"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_box",
+				"spawn_overrides": {
+				},
+				"step": "underground_structures",
+				"id": "fazcraft_hoaxes:flipside_basement"
+			},
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:flipside_basement"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_box",
+				"spawn_overrides": {
+				},
+				"step": "underground_structures",
+				"id": "fazcraft_hoaxes:parts_and_services"
+			},
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:parts_and_services"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_box",
+				"spawn_overrides": {
+				},
+				"step": "underground_structures",
+				"id": "fazcraft_hoaxes:phantom_bonnie_office"
+			},
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:phantom_bonnie_office"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "fazcraft_hoaxes:purple_frights"
+			},
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:purple_frights"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "fazcraft_hoaxes:sparkys_partyroom"
+			},
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sparkys_partyroom"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "fazcraft_hoaxes:sugar_toy_store"
+			},
+			"weight": 1.0,
+			"key": "fazcraft_hoaxes:sugar_toy_store"
+		}
+	]
+}

@@ -1,0 +1,191 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:ancient_tree"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ancient_tree"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:blazing_fortress"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blazing_fortress"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:echoing_ruins"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:echoing_ruins"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:ernos_cave"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ernos_cave"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:remanent_camp"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:remanent_camp"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:remanent_watch_tower"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:remanent_watch_tower"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:tavern"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:tavern"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_blacksmith_house"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_blacksmith_house"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_catacumbs_lugubrious"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_catacumbs_lugubrious"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_cathedral"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_cathedral"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_church"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_church"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_field_of_the_fallen"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_field_of_the_fallen"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_forgotten_sands"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_forgotten_sands"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_pantheon_of_sunleia"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_pantheon_of_sunleia"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_ruins_of_kamath"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_ruins_of_kamath"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:the_tower_of_eldrich"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:the_tower_of_eldrich"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "dungeons_and_combat:witch_hermit_house"
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:witch_hermit_house"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "fazcraft:ball_splash"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chocolate_drip"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:flamethrower_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gold_glint"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:honk_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:remnant_particle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:snow"
+		}
+	]
+}

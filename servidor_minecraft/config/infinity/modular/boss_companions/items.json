@@ -1,0 +1,48 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "boss_companions:crystalized_ender_dragon_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:dragon_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:elderguardianscaviarmodel"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:guardians_hatchling_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:healing_biscuit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:mini_spud_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:spudling"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:warden_essence"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:warling_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:witherite_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:withersremnant"
+		}
+	]
+}

@@ -1,0 +1,168 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:ancient_stronghold"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:ancient_stronghold"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:ancient_tower_remains"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:ancient_tower_remains"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_box",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:cloudy_temple"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:cloudy_temple"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_box",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					}
+				},
+				"step": "underground_decoration",
+				"id": "legendary_monsters:collapsed_kingdom"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:collapsed_kingdom"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:frostbitten_temple"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:frostbitten_temple"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:lava_eater_spawn"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:lava_eater_spawn"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:mossy_temple"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:mossy_temple"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "piece",
+						"spawns": [
+							{
+								"weight": 1,
+								"minCount": 1,
+								"type": "legendary_monsters:bomber",
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:ruined_pyramid"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:ruined_pyramid"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:shulker_tower"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:shulker_tower"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:skeletosaurus_nest"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:skeletosaurus_nest"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:soul_fortress_remains"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:soul_fortress_remains"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					}
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:space_station"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:space_station"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "legendary_monsters:warped_fungussus_nest"
+			},
+			"weight": 1.0,
+			"key": "legendary_monsters:warped_fungussus_nest"
+		}
+	]
+}

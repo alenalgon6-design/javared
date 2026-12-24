@@ -1,0 +1,136 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "jeg:big_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:big_sonic_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:blood"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:blue_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:bubble_ammo"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:casing"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:confetti"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:entity_laser_glint"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flare"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flare_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flare_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:flare_smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ghost_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:ghost_glint"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:healing_glint"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:hit_marker"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:phantom_gunner"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:phantom_gunner_swarm"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:popcorn"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:scrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:second_layer_phantom_gunner_swarm"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:small_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:smoke"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:smoke_cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:smoke_effect"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:sonic_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:soul_lava"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:spark"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:spectre_casing"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:typhoonee_beam"
+		}
+	]
+}

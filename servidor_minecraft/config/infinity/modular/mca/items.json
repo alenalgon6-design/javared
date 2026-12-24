@@ -1,0 +1,936 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "mca:baby_boy"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:baby_girl"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:black_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blue_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:blueprint"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_blueprint"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_cult_0"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_cult_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_cult_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_cult_ancient"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_family"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_infection"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_romance"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_rose_gold"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:book_supporters"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:bouquet"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:brown_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:civil_registry"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cobblestone_slanted_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cobblestone_upright_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:comb"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cross_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:cyan_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:deepslate_slanted_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:deepslate_upright_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:divorce_papers"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:engagement_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:engagement_ring_rg"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:family_tree"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:female_villager_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:female_zombie_villager_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:golden_slanted_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:golden_upright_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gravelling_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:gray_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:green_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:grim_reaper_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:jeweler_workbench"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:letter"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_blue_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:light_gray_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:lime_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:magenta_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:male_villager_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:male_zombie_villager_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:matchmakers_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:needle_and_thread"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:orange_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:pink_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:potion_of_feminity"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:potion_of_masculinity"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:purple_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:red_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:rose_gold_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:rose_gold_dust"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:rose_gold_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:scythe"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:sirben_baby_boy"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:sirben_baby_girl"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:slanted_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:staff_of_life"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:upright_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager_editor"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:villager_tracker"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:wall_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:wedding_ring"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:wedding_ring_rg"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:whistle"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:white_warped_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:wooden_slanted_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:wooden_upright_headstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_acacia_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_bamboo_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_birch_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_cherry_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_crimson_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_dark_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_jungle_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_mangrove_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_oak_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_spruce_crib"
+		},
+		{
+			"weight": 1.0,
+			"key": "mca:yellow_warped_crib"
+		}
+	]
+}

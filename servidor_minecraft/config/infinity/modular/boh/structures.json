@@ -1,0 +1,136 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_1"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_1"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_2"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_2"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_3"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_3"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_4"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_4"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_5"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_5"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_6"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_6"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_7"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_7"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_8"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_8"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:backrooms_9"
+			},
+			"weight": 1.0,
+			"key": "boh:backrooms_9"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:boiler_room"
+			},
+			"weight": 1.0,
+			"key": "boh:boiler_room"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:gasterroom"
+			},
+			"weight": 1.0,
+			"key": "boh:gasterroom"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "boh:the_baseplate"
+			},
+			"weight": 1.0,
+			"key": "boh:the_baseplate"
+		}
+	]
+}

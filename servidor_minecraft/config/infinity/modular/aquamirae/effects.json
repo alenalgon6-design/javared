@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6750055,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:armor_shatter"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6750055,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:crystallization"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6750055,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:devouring_curse"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 16762624,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:fury_of_the_depths"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -6750055,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:health_shatter"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 16762624,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:maelstrom_omen"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6750055,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:poison_immunity"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 16762624,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "aquamirae:resilience_of_the_depths"
+		}
+	]
+}

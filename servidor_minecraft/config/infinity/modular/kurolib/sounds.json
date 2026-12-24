@@ -1,0 +1,108 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "kurolib:choking"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:creek_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:fear_beat"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:h2o"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:meem"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:ovdr_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:paranoia_ambience"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:paranoia_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:player_cough"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:player_cough_f"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:plush_quack"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:plush_squish"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:plushy_meat"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:radiation_ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:skillet"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:strick_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:tac0dile_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:tater_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:tinnitus"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:vine_boom"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:yemm"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:yemm_loud"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:yemm_ping"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:zeus_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:zeus_plush"
+		},
+		{
+			"weight": 1.0,
+			"key": "kurolib:zeus_plush_squish"
+		}
+	]
+}

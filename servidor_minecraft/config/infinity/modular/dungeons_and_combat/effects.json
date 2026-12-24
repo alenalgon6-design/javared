@@ -1,0 +1,427 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -5179904,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_fire"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -4587765,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:acid_fire_edge"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -5376,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_armor_bonus"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -3557768,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ammit_edge"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -3526351,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bleeding"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -7594466,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bleeding_edge"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -13369396,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:blessing_of_neptune"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -5855037,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:broken_armor"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -5855037,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:broken_armor_ii"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -5855037,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:broken_armor_iii"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -7768509,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:bronze_barbarian_helmet_bonus"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6730217,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:burning_aura"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -1732864,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:burning_edge"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:champion_belt_effect"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -2854956,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:conductive"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -7266778,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:crimson_rage"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -4207,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:curse_of_the_sun"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -14409439,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:deadly_aura"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -3404763,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:death_mark"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ernos_necklace"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fang_necklace_effect"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -13823470,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fatal_oath"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -13823470,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fatal_oath_ii"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -13823470,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:fatal_oath_iii"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -3249122,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:flame_grant_me_strength"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -12827287,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:forgotten_entity"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -7536660,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:frostbite"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -3617317,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:horuso_armo_bonus"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hunter_boots_effect"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -12834012,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hunter_fury"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -12834012,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:hunter_fury_ii"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -6684673,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ice_resistance"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:klauen_necklace_effect"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -7006432,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:life_stealer"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -12896454,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:man_of_dark_steel"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -9605259,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:man_of_steel"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -10514882,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:poisoned_edge"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -3866855,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:processed_antidote_shield"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:ring_of_life_effect"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -4521960,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:scarlet_restoration"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -4521960,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:scarlet_restoration_ii"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -4521960,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:scarlet_restoration_iii"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:scorpion_claw_effect"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": -1,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:steel_shoulder_effect"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -9683603,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:toxic_edge"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": -7257973,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:toxin"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": -14869219,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "dungeons_and_combat:wither_edge"
+		}
+	]
+}

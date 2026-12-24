@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "knightlib:empty_grail"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightlib:filled_grail"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightlib:great_chalice"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightlib:great_essence"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightlib:homunculus"
+		},
+		{
+			"weight": 1.0,
+			"key": "knightlib:small_essence"
+		}
+	]
+}

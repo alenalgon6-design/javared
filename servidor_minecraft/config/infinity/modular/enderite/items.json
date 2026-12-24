@@ -1,0 +1,164 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "enderite:budding_ender_crystal"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:cracked_enderite_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:end_respawn_anchor"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:ender_crystal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:ender_crystal_cluster"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:ender_crystal_shard"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:ender_dust"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:ender_pearl_staff"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_elytra_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_scrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:enderite_upgrade_smithing_template"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_elytra_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:gilded_enderite_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:hardened_end_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:large_ender_crystal_bud"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:medium_ender_crystal_bud"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:raw_enderite"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:raw_enderite_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "enderite:small_ender_crystal_bud"
+		}
+	]
+}

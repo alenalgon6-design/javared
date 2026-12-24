@@ -1,0 +1,128 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "c:chest"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:fence_gates"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:glass_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:glass_panes"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:needs_netherite_tool"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/bluestone"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/coal"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/copper"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/diamond"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/emerald"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/gold"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/iron"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/lapis"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/redstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/titanium"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores/uranium"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores_in_ground/broodstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores_in_ground/deepslate"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores_in_ground/myrmite"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores_in_ground/rockite"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:ores_in_ground/stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:sandstone/blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:sandstone/slabs"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:sandstone/stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:stones"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:storage_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:storage_blocks/raw_titanium"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:storage_blocks/raw_uranium"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:storage_blocks/titanium"
+		},
+		{
+			"weight": 1.0,
+			"key": "c:storage_blocks/uranium"
+		}
+	]
+}

@@ -1,0 +1,468 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "fazcraft:ahur"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:anthem"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bbdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bbhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bbidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bbstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:block.plush.bighonk"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:block.shreddy.interact"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonniedeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonniehurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonnieidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:bonniestep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:buttondeactivate"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cannon.pirate.shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cannon.pizza.shoot"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chairroll"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chicadeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chicahurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chicaidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:chicastep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cinematicbbstinger"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cinematicconvert"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:clik"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:creepintowardsthedoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cupcakedeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:cupcakejump"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:doorbutton"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:doorsound"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo02death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo02hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo02idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endo02steps"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endodeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endohurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endoidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:endostep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:entity.endoplush.death"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:entity.endoplush.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:entity.endoplush.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:entity.endoplush.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:entity.pizzasim.airhorn"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:entity.spotted.world"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fazcamflash"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fazcamrecharge"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fnaf1spot"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:fnaf2spot"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxydeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxyhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxyidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:foxystep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddydeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddyhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddyidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:freddystep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbeardeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbearidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:frostbearstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gfahur"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gfdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gfhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:gfstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:handunit_equip"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:handunitspeak"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hatterangthrow"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:honk"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hulinkstart"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:hulinksuccess"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:item.fazcoin.interact"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jjdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jjhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:jjidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:lightbutton"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangledeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:manglehurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:mangleidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:manglesteps"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:maskon"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:phonering"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:remnant"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:robotvoice"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqhiss"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqjumpscare"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqspawn"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqsteps"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqtele1"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:rwqtele2"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:staycalm"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:sting"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:stonecold"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:talkinginyoursleep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:teleport"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tltfnaf1"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:tltfnaf2"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toreador"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toybdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toybhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toybidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toybstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toyccupcakedeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toycdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toychurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toycidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toycsteps"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toyfdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toyfhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toyfidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:toyfstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wbondeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wbonhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wbonidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wbonstep"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wfreddydeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wfreddyhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wfreddyidle"
+		},
+		{
+			"weight": 1.0,
+			"key": "fazcraft:wfreddystep"
+		}
+	]
+}

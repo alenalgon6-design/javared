@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "jeg:beehives"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:fragile"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:nests/beehives"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:squishy"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "jeg:wood"
+		}
+	]
+}

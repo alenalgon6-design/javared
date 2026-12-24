@@ -1,0 +1,120 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "boh:analog_television"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analog_tv_boiled"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:analog_tv_sadako"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:backrooms_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:base_tv_event"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:computer"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:gojibreath"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:jar_o_wisp"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:ovamorph_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:pipe_burst"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:poker_night"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_even_no_more"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_bart"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_bill"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_billy"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_clark"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_courage"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_cove"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_fleshpit"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_frankenstein"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_gemini"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_local_58"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_max"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_needle_mouse"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_operator"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_selene"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_shamrock"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:tv_event_wyoming"
+		},
+		{
+			"weight": 1.0,
+			"key": "boh:twig_trap"
+		}
+	]
+}

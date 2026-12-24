@@ -1,0 +1,692 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aegirocassis_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aegirocassis_hover"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aegirocassis_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:aegirocassis_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:barinasuchus_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:barinasuchus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:barinasuchus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:barinasuchus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:barinasuchus_threaten"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_call"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:brachiosaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:bug_buzz"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:bug_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:bug_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_charge"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_headbutt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_headbutt_vocal"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_sniff"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:carnotaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:coelacanthus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:coelacanthus_flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:coelacanthus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:desmatosuchus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dimorphodon_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dimorphodon_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dimorphodon_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:diplocaulus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:doomsurf_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dromaeosaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dromaeosaurus_eepy"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dromaeosaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dromaeosaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dunkleosteus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dunkleosteus_flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:dunkleosteus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:grug_chase"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:grug_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:grug_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:grug_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:hibbertopterus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:hibbertopterus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:hibbertopterus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:hibbertopterus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish_flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:jawless_fish_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kaprosuchus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kaprosuchus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kaprosuchus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kentrosaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_nymph_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:kimmeridgebrachypteraeschnidium_nymph_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:large_dunkleosteus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:leptictidium_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:leptictidium_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:leptictidium_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze_jump"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze_spit"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:living_ooze_squish"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_chainsmoker"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:lystrosaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_sniff"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:majungasaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:manipulator_attack_slash"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:manipulator_attack_vocal"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:manipulator_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:manipulator_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:manipulator_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:manipulator_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:medium_dunkleosteus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:megalania_tail_swing"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus_bellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:metriorhynchus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mosasaurus_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mosasaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mosasaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:mosasaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:onchopristis_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:onchopristis_flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:onchopristis_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_bonk"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pachycephalosaurus_warn"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_bounce"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:praepusa_mitosis"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_call"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:psilopterus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pterodactylus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pterodactylus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pterodactylus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:pummel_and_snatch_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:small_dunkleosteus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus_bite"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus_flop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:stethacanthus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:talpanas_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:talpanas_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:talpanas_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tar_pop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:tarifying_disc"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:telecrex_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:telecrex_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:telecrex_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:therizinosaurus_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:therizinosaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:therizinosaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:therizinosaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:therizinosaurus_notice"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:therizinosaurus_roar"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:therizinosaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:transmogrifier_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:transmogrifier_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:transmogrifier_stop"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:ulughbegsaurus_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:unicorn_death"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:unicorn_hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "unusual_prehistory:unicorn_idle"
+		}
+	]
+}

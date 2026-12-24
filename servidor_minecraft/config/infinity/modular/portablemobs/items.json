@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "portablemobs:basic_capture_cell"
+		},
+		{
+			"weight": 1.0,
+			"key": "portablemobs:master_capture_cell"
+		}
+	]
+}

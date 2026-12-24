@@ -1,0 +1,24 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "boss_companions:dragonhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:guardianhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:spudhurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:wardlinghurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "boss_companions:witheritehurt"
+		}
+	]
+}

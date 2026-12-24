@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music.bellringer"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music.fortuna"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music.rosalyne"
+		},
+		{
+			"weight": 1.0,
+			"key": "meetyourfight:music.swampjaw"
+		}
+	]
+}
